@@ -857,77 +857,77 @@
           "pos": "GK",
           "pred": 4.9,
           "cap": false,
-          "actual": null
+          "actual": 3
         },
         "112": {
           "name": "Van Hecke",
           "pos": "DEF",
           "pred": 5.4,
           "cap": false,
-          "actual": null
+          "actual": 0
         },
         "115": {
           "name": "De Cuyper",
           "pos": "DEF",
           "pred": 4.4,
           "cap": false,
-          "actual": null
+          "actual": 5
         },
         "332": {
           "name": "Justin",
           "pos": "DEF",
           "pred": 3.4,
           "cap": false,
-          "actual": null
+          "actual": 0
         },
         "40": {
           "name": "Rogers",
           "pos": "MID",
           "pred": 5.7,
           "cap": true,
-          "actual": null
+          "actual": 2
         },
         "366": {
           "name": "Wirtz",
           "pos": "MID",
           "pred": 5.1,
           "cap": false,
-          "actual": null
+          "actual": 10
         },
         "68": {
           "name": "Tavernier",
           "pos": "MID",
           "pred": 5.0,
           "cap": false,
-          "actual": null
+          "actual": 1
         },
         "124": {
           "name": "Groß",
           "pos": "MID",
           "pred": 4.5,
           "cap": false,
-          "actual": null
+          "actual": 3
         },
         "411": {
           "name": "Haaland",
           "pos": "FWD",
           "pred": 5.6,
           "cap": false,
-          "actual": null
+          "actual": 8
         },
         "79": {
           "name": "Evanilson",
           "pos": "FWD",
           "pred": 4.5,
           "cap": false,
-          "actual": null
+          "actual": 2
         },
         "166": {
           "name": "N.Jackson",
           "pos": "FWD",
           "pred": 3.7,
           "cap": false,
-          "actual": null
+          "actual": 2
         }
       },
       "cap": "Rogers",
@@ -938,28 +938,28 @@
           "name": "Tzolakis",
           "pos": "GK",
           "pred": 4.9,
-          "actual": null
+          "actual": 3
         },
         {
           "id": 504,
           "name": "Vuskovic",
           "pos": "DEF",
           "pred": 2.9,
-          "actual": null
+          "actual": 5
         },
         {
           "id": 53,
           "name": "Manzambi",
           "pos": "MID",
           "pred": 3.1,
-          "actual": null
+          "actual": 2
         },
         {
           "id": 8,
           "name": "Calafiori",
           "pos": "DEF",
           "pred": 2.9,
-          "actual": null
+          "actual": 0
         }
       ],
       "transfers": [
@@ -968,16 +968,16 @@
           "out_name": "Evanilson",
           "in_id": 379,
           "in_name": "Isak",
-          "out_actual": null,
-          "in_actual": null
+          "out_actual": 2,
+          "in_actual": 2
         },
         {
           "out_id": 40,
           "out_name": "Rogers",
           "in_id": 426,
           "in_name": "B.Fernandes",
-          "out_actual": null,
-          "in_actual": null
+          "out_actual": 2,
+          "in_actual": 1
         }
       ]
     },
@@ -993,56 +993,49 @@
         "332": {
           "name": "Justin",
           "pos": "DEF",
-          "pred": 5.3,
+          "pred": 5.2,
           "cap": false,
           "actual": null
         },
         "115": {
           "name": "De Cuyper",
           "pos": "DEF",
-          "pred": 5.2,
+          "pred": 5.0,
           "cap": false,
           "actual": null
         },
         "504": {
           "name": "Vuskovic",
           "pos": "DEF",
-          "pred": 4.7,
+          "pred": 4.6,
           "cap": false,
-          "actual": null
-        },
-        "68": {
-          "name": "Tavernier",
-          "pos": "MID",
-          "pred": 5.6,
-          "cap": true,
           "actual": null
         },
         "453": {
           "name": "Barnes",
           "pos": "MID",
           "pred": 5.3,
+          "cap": true,
+          "actual": null
+        },
+        "68": {
+          "name": "Tavernier",
+          "pos": "MID",
+          "pred": 5.2,
           "cap": false,
           "actual": null
         },
         "124": {
           "name": "Groß",
           "pos": "MID",
-          "pred": 4.7,
+          "pred": 4.6,
           "cap": false,
           "actual": null
         },
         "366": {
           "name": "Wirtz",
           "pos": "MID",
-          "pred": 4.6,
-          "cap": false,
-          "actual": null
-        },
-        "166": {
-          "name": "N.Jackson",
-          "pos": "FWD",
-          "pred": 5.0,
+          "pred": 4.4,
           "cap": false,
           "actual": null
         },
@@ -1053,16 +1046,23 @@
           "cap": false,
           "actual": null
         },
+        "166": {
+          "name": "N.Jackson",
+          "pos": "FWD",
+          "pred": 4.7,
+          "cap": false,
+          "actual": null
+        },
         "79": {
           "name": "Evanilson",
           "pos": "FWD",
-          "pred": 4.8,
+          "pred": 4.6,
           "cap": false,
           "actual": null
         }
       },
-      "cap": "Tavernier",
-      "cap_id": 68,
+      "cap": "Barnes",
+      "cap_id": 453,
       "bench": [
         {
           "id": 57,
@@ -1075,21 +1075,21 @@
           "id": 166,
           "name": "N.Jackson",
           "pos": "FWD",
-          "pred": 5.0,
+          "pred": 4.7,
           "actual": null
         },
         {
           "id": 504,
           "name": "Vuskovic",
           "pos": "DEF",
-          "pred": 4.7,
+          "pred": 4.6,
           "actual": null
         },
         {
           "id": 332,
           "name": "Justin",
           "pos": "DEF",
-          "pred": 5.3,
+          "pred": 5.2,
           "actual": null
         }
       ],
@@ -1097,16 +1097,16 @@
         {
           "out_id": 366,
           "out_name": "Wirtz",
-          "in_id": 426,
-          "in_name": "B.Fernandes",
+          "in_id": 427,
+          "in_name": "Mbeumo",
           "out_actual": null,
           "in_actual": null
         },
         {
           "out_id": 112,
           "out_name": "Van Hecke",
-          "in_id": 330,
-          "in_name": "Bogle",
+          "in_id": 230,
+          "in_name": "Branthwaite",
           "out_actual": null,
           "in_actual": null
         },
@@ -1121,5 +1121,5 @@
       ]
     }
   },
-  "updated": "2026-12-04T12:10:00Z"
+  "updated": "2026-12-04T15:07:11Z"
 }
