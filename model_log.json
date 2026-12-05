@@ -1119,7 +1119,138 @@
           "in_actual": null
         }
       ]
+    },
+    "15": {
+      "players": {
+        "572": {
+          "name": "Tzolakis",
+          "pos": "GK",
+          "pred": 4.8,
+          "cap": false,
+          "actual": null
+        },
+        "115": {
+          "name": "De Cuyper",
+          "pos": "DEF",
+          "pred": 6.7,
+          "cap": false,
+          "actual": null
+        },
+        "362": {
+          "name": "Jacquet",
+          "pos": "DEF",
+          "pred": 4.7,
+          "cap": false,
+          "actual": null
+        },
+        "112": {
+          "name": "Van Hecke",
+          "pos": "DEF",
+          "pred": 3.7,
+          "cap": false,
+          "actual": null
+        },
+        "124": {
+          "name": "Groß",
+          "pos": "MID",
+          "pred": 5.9,
+          "cap": false,
+          "actual": null
+        },
+        "453": {
+          "name": "Barnes",
+          "pos": "MID",
+          "pred": 4.7,
+          "cap": false,
+          "actual": null
+        },
+        "366": {
+          "name": "Wirtz",
+          "pos": "MID",
+          "pred": 4.4,
+          "cap": false,
+          "actual": null
+        },
+        "68": {
+          "name": "Tavernier",
+          "pos": "MID",
+          "pred": 3.7,
+          "cap": false,
+          "actual": null
+        },
+        "411": {
+          "name": "Haaland",
+          "pos": "FWD",
+          "pred": 7.9,
+          "cap": true,
+          "actual": null
+        },
+        "379": {
+          "name": "Isak",
+          "pos": "FWD",
+          "pred": 4.5,
+          "cap": false,
+          "actual": null
+        },
+        "79": {
+          "name": "Evanilson",
+          "pos": "FWD",
+          "pred": 3.5,
+          "cap": false,
+          "actual": null
+        }
+      },
+      "cap": "Haaland",
+      "cap_id": 411,
+      "bench": [
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "pos": "GK",
+          "pred": 4.8,
+          "actual": null
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "pos": "MID",
+          "pred": 5.9,
+          "actual": null
+        },
+        {
+          "id": 362,
+          "name": "Jacquet",
+          "pos": "DEF",
+          "pred": 4.7,
+          "actual": null
+        },
+        {
+          "id": 112,
+          "name": "Van Hecke",
+          "pos": "DEF",
+          "pred": 3.7,
+          "actual": null
+        }
+      ],
+      "transfers": [
+        {
+          "out_id": 449,
+          "out_name": "Hall",
+          "in_id": 334,
+          "in_name": "Muharemović",
+          "out_actual": null,
+          "in_actual": null
+        },
+        {
+          "out_id": 79,
+          "out_name": "Evanilson",
+          "in_id": 249,
+          "in_name": "Barry",
+          "out_actual": null,
+          "in_actual": null
+        }
+      ]
     }
   },
-  "updated": "2026-12-05T09:06:54Z"
+  "updated": "2026-12-05T12:09:06Z"
 }
