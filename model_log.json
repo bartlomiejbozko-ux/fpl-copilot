@@ -1278,7 +1278,7 @@
         "332": {
           "name": "Justin",
           "pos": "DEF",
-          "pred": 4.9,
+          "pred": 5.0,
           "cap": false,
           "actual": null
         },
@@ -1306,7 +1306,7 @@
         "366": {
           "name": "Wirtz",
           "pos": "MID",
-          "pred": 4.4,
+          "pred": 4.9,
           "cap": false,
           "actual": null
         },
@@ -1320,7 +1320,7 @@
         "411": {
           "name": "Haaland",
           "pos": "FWD",
-          "pred": 6.3,
+          "pred": 6.4,
           "cap": false,
           "actual": null
         },
@@ -1367,19 +1367,11 @@
           "id": 332,
           "name": "Justin",
           "pos": "DEF",
-          "pred": 4.9,
+          "pred": 5.0,
           "actual": null
         }
       ],
       "transfers": [
-        {
-          "out_id": 449,
-          "out_name": "Hall",
-          "in_id": 598,
-          "in_name": "Elvedi",
-          "out_actual": null,
-          "in_actual": null
-        },
         {
           "out_id": 453,
           "out_name": "Barnes",
@@ -1391,5 +1383,5 @@
       ]
     }
   },
-  "updated": "2026-12-12T15:06:29Z"
+  "updated": "2026-12-12T18:08:32Z"
 }
