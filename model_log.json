@@ -1289,17 +1289,17 @@
           "cap": false,
           "actual": null
         },
-        "68": {
-          "name": "Tavernier",
-          "pos": "MID",
-          "pred": 6.4,
-          "cap": false,
-          "actual": null
-        },
         "124": {
           "name": "Groß",
           "pos": "MID",
-          "pred": 6.3,
+          "pred": 6.7,
+          "cap": false,
+          "actual": null
+        },
+        "68": {
+          "name": "Tavernier",
+          "pos": "MID",
+          "pred": 6.6,
           "cap": false,
           "actual": null
         },
@@ -1327,7 +1327,7 @@
         "79": {
           "name": "Evanilson",
           "pos": "FWD",
-          "pred": 5.7,
+          "pred": 5.8,
           "cap": false,
           "actual": null
         },
@@ -1353,7 +1353,7 @@
           "id": 79,
           "name": "Evanilson",
           "pos": "FWD",
-          "pred": 5.7,
+          "pred": 5.8,
           "actual": null
         },
         {
@@ -1375,13 +1375,21 @@
         {
           "out_id": 453,
           "out_name": "Barnes",
-          "in_id": 127,
-          "in_name": "Gomez",
+          "in_id": 86,
+          "in_name": "Lewis-Potter",
+          "out_actual": null,
+          "in_actual": null
+        },
+        {
+          "out_id": 112,
+          "out_name": "Van Hecke",
+          "in_id": 533,
+          "in_name": "Mukiele",
           "out_actual": null,
           "in_actual": null
         }
       ]
     }
   },
-  "updated": "2026-12-13T12:10:49Z"
+  "updated": "2026-12-13T15:06:54Z"
 }
