@@ -1401,7 +1401,7 @@
         "112": {
           "name": "Van Hecke",
           "pos": "DEF",
-          "pred": 4.5,
+          "pred": 4.7,
           "cap": false,
           "actual": null
         },
@@ -1412,13 +1412,6 @@
           "cap": false,
           "actual": null
         },
-        "362": {
-          "name": "Jacquet",
-          "pos": "DEF",
-          "pred": 3.6,
-          "cap": false,
-          "actual": null
-        },
         "426": {
           "name": "B.Fernandes",
           "pos": "MID",
@@ -1426,15 +1419,15 @@
           "cap": false,
           "actual": null
         },
-        "124": {
-          "name": "Groß",
+        "453": {
+          "name": "Barnes",
           "pos": "MID",
-          "pred": 4.7,
+          "pred": 4.8,
           "cap": false,
           "actual": null
         },
-        "453": {
-          "name": "Barnes",
+        "124": {
+          "name": "Groß",
           "pos": "MID",
           "pred": 4.7,
           "cap": false,
@@ -1450,7 +1443,7 @@
         "366": {
           "name": "Wirtz",
           "pos": "MID",
-          "pred": 3.8,
+          "pred": 3.9,
           "cap": false,
           "actual": null
         },
@@ -1459,6 +1452,13 @@
           "pos": "FWD",
           "pred": 5.9,
           "cap": true,
+          "actual": null
+        },
+        "379": {
+          "name": "Isak",
+          "pos": "FWD",
+          "pred": 3.6,
+          "cap": false,
           "actual": null
         }
       },
@@ -1476,7 +1476,7 @@
           "id": 453,
           "name": "Barnes",
           "pos": "MID",
-          "pred": 4.7,
+          "pred": 4.8,
           "actual": null
         },
         {
@@ -1490,12 +1490,12 @@
           "id": 112,
           "name": "Van Hecke",
           "pos": "DEF",
-          "pred": 4.5,
+          "pred": 4.7,
           "actual": null
         }
       ],
       "transfers": []
     }
   },
-  "updated": "2026-12-19T18:06:24Z"
+  "updated": "2026-12-19T21:05:00Z"
 }
