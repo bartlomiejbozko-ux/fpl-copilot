@@ -1266,77 +1266,77 @@
           "pos": "GK",
           "pred": 3.9,
           "cap": false,
-          "actual": null
+          "actual": 2
         },
         "115": {
           "name": "De Cuyper",
           "pos": "DEF",
           "pred": 7.3,
           "cap": true,
-          "actual": null
+          "actual": 14
         },
         "362": {
           "name": "Jacquet",
           "pos": "DEF",
           "pred": 4.9,
           "cap": false,
-          "actual": null
+          "actual": 3
         },
         "332": {
           "name": "Justin",
           "pos": "DEF",
           "pred": 3.8,
           "cap": false,
-          "actual": null
+          "actual": 6
         },
         "124": {
           "name": "Groß",
           "pos": "MID",
           "pred": 6.7,
           "cap": false,
-          "actual": null
+          "actual": 8
         },
         "68": {
           "name": "Tavernier",
           "pos": "MID",
           "pred": 6.3,
           "cap": false,
-          "actual": null
+          "actual": 3
         },
         "366": {
           "name": "Wirtz",
           "pos": "MID",
           "pred": 4.6,
           "cap": false,
-          "actual": null
+          "actual": 6
         },
         "426": {
           "name": "B.Fernandes",
           "pos": "MID",
           "pred": 3.7,
           "cap": false,
-          "actual": null
+          "actual": 15
         },
         "411": {
           "name": "Haaland",
           "pos": "FWD",
           "pred": 6.3,
           "cap": false,
-          "actual": null
+          "actual": 13
         },
         "79": {
           "name": "Evanilson",
           "pos": "FWD",
           "pred": 5.7,
           "cap": false,
-          "actual": null
+          "actual": 2
         },
         "379": {
           "name": "Isak",
           "pos": "FWD",
           "pred": 4.3,
           "cap": false,
-          "actual": null
+          "actual": 2
         }
       },
       "cap": "De Cuyper",
@@ -1347,28 +1347,28 @@
           "name": "Petrović",
           "pos": "GK",
           "pred": 3.9,
-          "actual": null
+          "actual": 2
         },
         {
           "id": 79,
           "name": "Evanilson",
           "pos": "FWD",
           "pred": 5.7,
-          "actual": null
+          "actual": 2
         },
         {
           "id": 112,
           "name": "Van Hecke",
           "pos": "DEF",
           "pred": 3.4,
-          "actual": null
+          "actual": 3
         },
         {
           "id": 332,
           "name": "Justin",
           "pos": "DEF",
           "pred": 3.8,
-          "actual": null
+          "actual": 6
         }
       ],
       "transfers": [
@@ -1377,8 +1377,8 @@
           "out_name": "Barnes",
           "in_id": 127,
           "in_name": "Gomez",
-          "out_actual": null,
-          "in_actual": null
+          "out_actual": 18,
+          "in_actual": 16
         }
       ]
     },
@@ -1394,14 +1394,14 @@
         "115": {
           "name": "De Cuyper",
           "pos": "DEF",
-          "pred": 5.8,
-          "cap": true,
+          "pred": 5.6,
+          "cap": false,
           "actual": null
         },
         "112": {
           "name": "Van Hecke",
           "pos": "DEF",
-          "pred": 4.7,
+          "pred": 4.5,
           "cap": false,
           "actual": null
         },
@@ -1412,17 +1412,24 @@
           "cap": false,
           "actual": null
         },
+        "362": {
+          "name": "Jacquet",
+          "pos": "DEF",
+          "pred": 3.6,
+          "cap": false,
+          "actual": null
+        },
         "426": {
           "name": "B.Fernandes",
           "pos": "MID",
-          "pred": 5.7,
+          "pred": 5.4,
           "cap": false,
           "actual": null
         },
         "453": {
           "name": "Barnes",
           "pos": "MID",
-          "pred": 5.0,
+          "pred": 4.9,
           "cap": false,
           "actual": null
         },
@@ -1436,14 +1443,14 @@
         "366": {
           "name": "Wirtz",
           "pos": "MID",
-          "pred": 3.9,
+          "pred": 3.7,
           "cap": false,
           "actual": null
         },
         "68": {
           "name": "Tavernier",
           "pos": "MID",
-          "pred": 3.8,
+          "pred": 3.6,
           "cap": false,
           "actual": null
         },
@@ -1451,19 +1458,12 @@
           "name": "Haaland",
           "pos": "FWD",
           "pred": 5.7,
-          "cap": false,
-          "actual": null
-        },
-        "379": {
-          "name": "Isak",
-          "pos": "FWD",
-          "pred": 3.6,
-          "cap": false,
+          "cap": true,
           "actual": null
         }
       },
-      "cap": "De Cuyper",
-      "cap_id": 115,
+      "cap": "Haaland",
+      "cap_id": 411,
       "bench": [
         {
           "id": 572,
@@ -1476,7 +1476,7 @@
           "id": 453,
           "name": "Barnes",
           "pos": "MID",
-          "pred": 5.0,
+          "pred": 4.9,
           "actual": null
         },
         {
@@ -1490,12 +1490,12 @@
           "id": 112,
           "name": "Van Hecke",
           "pos": "DEF",
-          "pred": 4.7,
+          "pred": 4.5,
           "actual": null
         }
       ],
       "transfers": []
     }
   },
-  "updated": "2026-12-22T12:08:32Z"
+  "updated": "2026-12-22T15:06:21Z"
 }
