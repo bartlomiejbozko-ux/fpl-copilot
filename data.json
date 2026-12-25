@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:07:54Z",
+  "generated_at": "2026-12-25T06:10:52Z",
   "gw": {
     "current": 16,
     "next": 17,
@@ -156,12 +156,12 @@
         "corners": null,
         "fk": null
       },
-      "price_mom": -2488,
+      "price_mom": -2553,
       "cost_change_event": 0,
       "price_pred": {
         "dir": "stable",
-        "score": 0.09,
-        "net": -2488,
+        "score": 0.1,
+        "net": -2553,
         "moved": 0
       },
       "rotation": {
@@ -225,7 +225,7 @@
       "floor": 2,
       "ceiling": 6,
       "haul": 0.0,
-      "sd": 1.98,
+      "sd": 2.02,
       "pts_last2": 3,
       "xgi_last2": 0.0,
       "eo_top": 0,
@@ -302,12 +302,12 @@
         "corners": null,
         "fk": null
       },
-      "price_mom": 7356,
+      "price_mom": 7394,
       "cost_change_event": 0,
       "price_pred": {
         "dir": "stable",
-        "score": 0.33,
-        "net": 7356,
+        "score": 0.34,
+        "net": 7394,
         "moved": 0
       },
       "rotation": {
@@ -370,8 +370,8 @@
       ],
       "floor": 2,
       "ceiling": 7,
-      "haul": 0.033,
-      "sd": 2.73,
+      "haul": 0.04,
+      "sd": 2.86,
       "pts_last2": 12,
       "xgi_last2": 0.03,
       "eo_top": 0,
@@ -448,12 +448,12 @@
         "corners": 2,
         "fk": 4
       },
-      "price_mom": 119739,
+      "price_mom": 120839,
       "cost_change_event": 1,
       "price_pred": {
         "dir": "rise",
-        "score": 0.31,
-        "net": 119739,
+        "score": 0.32,
+        "net": 120839,
         "moved": 1
       },
       "rotation": {
@@ -516,8 +516,8 @@
       ],
       "floor": 2,
       "ceiling": 12,
-      "haul": 0.199,
-      "sd": 4.37,
+      "haul": 0.192,
+      "sd": 4.48,
       "pts_last2": 16,
       "xgi_last2": 1.19,
       "eo_top": 95,
@@ -533,7 +533,7 @@
       "weather": {
         "temp": 11,
         "rain": 0.0,
-        "wind": 38
+        "wind": 37
       },
       "is_captain": false,
       "is_vice": false,
@@ -594,12 +594,12 @@
         "corners": null,
         "fk": null
       },
-      "price_mom": 70849,
+      "price_mom": 71889,
       "cost_change_event": 1,
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 70849,
+        "net": 71889,
         "moved": 1
       },
       "rotation": {
@@ -662,8 +662,8 @@
       ],
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.029,
-      "sd": 2.68,
+      "haul": 0.031,
+      "sd": 2.71,
       "pts_last2": 11,
       "xgi_last2": 0.22,
       "eo_top": 5,
@@ -678,8 +678,8 @@
       "team_id": 14,
       "weather": {
         "temp": 6,
-        "rain": 0.0,
-        "wind": 13
+        "rain": 0.4,
+        "wind": 12
       },
       "is_captain": false,
       "is_vice": false,
@@ -740,12 +740,12 @@
         "corners": 1,
         "fk": 1
       },
-      "price_mom": -395320,
+      "price_mom": -399570,
       "cost_change_event": -1,
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -395320,
+        "net": -399570,
         "moved": -1
       },
       "rotation": {
@@ -807,9 +807,9 @@
         }
       ],
       "floor": 2,
-      "ceiling": 8,
-      "haul": 0.067,
-      "sd": 3.13,
+      "ceiling": 9,
+      "haul": 0.077,
+      "sd": 3.33,
       "pts_last2": 5,
       "xgi_last2": 0.29,
       "eo_top": 70,
@@ -886,12 +886,12 @@
         "corners": 3,
         "fk": 2
       },
-      "price_mom": 51819,
+      "price_mom": 51993,
       "cost_change_event": 0,
       "price_pred": {
         "dir": "stable",
         "score": 0.2,
-        "net": 51819,
+        "net": 51993,
         "moved": 0
       },
       "rotation": {
@@ -954,8 +954,8 @@
       ],
       "floor": 2,
       "ceiling": 9,
-      "haul": 0.069,
-      "sd": 2.96,
+      "haul": 0.068,
+      "sd": 2.98,
       "pts_last2": 9,
       "xgi_last2": 1.79,
       "eo_top": 60,
@@ -970,8 +970,8 @@
       "team_id": 14,
       "weather": {
         "temp": 6,
-        "rain": 0.0,
-        "wind": 13
+        "rain": 0.4,
+        "wind": 12
       },
       "is_captain": false,
       "is_vice": true,
@@ -1032,12 +1032,12 @@
         "corners": 1,
         "fk": 1
       },
-      "price_mom": 47913,
+      "price_mom": 48384,
       "cost_change_event": 0,
       "price_pred": {
         "dir": "stable",
         "score": 0.14,
-        "net": 47913,
+        "net": 48384,
         "moved": 0
       },
       "rotation": {
@@ -1100,8 +1100,8 @@
       ],
       "floor": 2,
       "ceiling": 10,
-      "haul": 0.124,
-      "sd": 3.71,
+      "haul": 0.122,
+      "sd": 3.78,
       "pts_last2": 18,
       "xgi_last2": 1.59,
       "eo_top": 95,
@@ -1117,7 +1117,7 @@
       "weather": {
         "temp": 11,
         "rain": 0.0,
-        "wind": 38
+        "wind": 37
       },
       "is_captain": false,
       "is_vice": false,
@@ -1178,12 +1178,12 @@
         "corners": 1,
         "fk": 1
       },
-      "price_mom": 61732,
+      "price_mom": 62717,
       "cost_change_event": 0,
       "price_pred": {
         "dir": "stable",
-        "score": 0.43,
-        "net": 61732,
+        "score": 0.44,
+        "net": 62717,
         "moved": 0
       },
       "rotation": {
@@ -1246,8 +1246,8 @@
       ],
       "floor": 2,
       "ceiling": 11,
-      "haul": 0.165,
-      "sd": 4.3,
+      "haul": 0.167,
+      "sd": 4.17,
       "pts_last2": 18,
       "xgi_last2": 2.37,
       "eo_top": 20,
@@ -1283,7 +1283,7 @@
       "price": 6.7,
       "form": 3.0,
       "ppg": "5.1",
-      "selected_by": "28.6",
+      "selected_by": "28.5",
       "status": "a",
       "news": "",
       "chance": null,
@@ -1324,12 +1324,12 @@
         "corners": null,
         "fk": null
       },
-      "price_mom": -490857,
+      "price_mom": -495682,
       "cost_change_event": -1,
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -490857,
+        "net": -495682,
         "moved": -1
       },
       "rotation": {
@@ -1392,8 +1392,8 @@
       ],
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.036,
-      "sd": 2.82,
+      "haul": 0.038,
+      "sd": 2.81,
       "pts_last2": 4,
       "xgi_last2": 0.21,
       "eo_top": 20,
@@ -1470,12 +1470,12 @@
         "corners": null,
         "fk": null
       },
-      "price_mom": -262185,
+      "price_mom": -264114,
       "cost_change_event": -1,
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -262185,
+        "net": -264114,
         "moved": -1
       },
       "rotation": {
@@ -1538,8 +1538,8 @@
       ],
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.044,
-      "sd": 3.04,
+      "haul": 0.05,
+      "sd": 3.07,
       "pts_last2": 4,
       "xgi_last2": 0.67,
       "eo_top": 10,
@@ -1554,8 +1554,8 @@
       "team_id": 14,
       "weather": {
         "temp": 6,
-        "rain": 0.0,
-        "wind": 13
+        "rain": 0.4,
+        "wind": 12
       },
       "is_captain": false,
       "is_vice": false,
@@ -1616,12 +1616,12 @@
         "corners": null,
         "fk": null
       },
-      "price_mom": 43596,
+      "price_mom": 43369,
       "cost_change_event": 1,
       "price_pred": {
         "dir": "rise",
         "score": 0.08,
-        "net": 43596,
+        "net": 43369,
         "moved": 1
       },
       "rotation": {
@@ -1684,8 +1684,8 @@
       ],
       "floor": 2,
       "ceiling": 12,
-      "haul": 0.185,
-      "sd": 4.16,
+      "haul": 0.165,
+      "sd": 4.07,
       "pts_last2": 19,
       "xgi_last2": 2.93,
       "eo_top": 195,
@@ -1699,9 +1699,9 @@
       },
       "team_id": 15,
       "weather": {
-        "temp": 5,
-        "rain": 0.2,
-        "wind": 14
+        "temp": 6,
+        "rain": 0.0,
+        "wind": 13
       },
       "is_captain": true,
       "is_vice": false,
@@ -1762,12 +1762,12 @@
         "corners": null,
         "fk": null
       },
-      "price_mom": 26362,
+      "price_mom": 26410,
       "cost_change_event": 0,
       "price_pred": {
         "dir": "stable",
         "score": 0.26,
-        "net": 26362,
+        "net": 26410,
         "moved": 0
       },
       "rotation": {
@@ -1830,8 +1830,8 @@
       ],
       "floor": 3,
       "ceiling": 7,
-      "haul": 0.0,
-      "sd": 2.22,
+      "haul": 0.001,
+      "sd": 2.25,
       "pts_last2": 10,
       "xgi_last2": 0.0,
       "eo_top": 0,
@@ -1846,8 +1846,8 @@
       "team_id": 11,
       "weather": {
         "temp": 7,
-        "rain": 1.0,
-        "wind": 17
+        "rain": 1.2,
+        "wind": 21
       },
       "is_captain": false,
       "is_vice": false,
@@ -1867,7 +1867,7 @@
       "price": 6.6,
       "form": 9.4,
       "ppg": "6.1",
-      "selected_by": "24.8",
+      "selected_by": "24.9",
       "status": "a",
       "news": "",
       "chance": null,
@@ -1908,12 +1908,12 @@
         "corners": null,
         "fk": 3
       },
-      "price_mom": 227829,
+      "price_mom": 228441,
       "cost_change_event": 1,
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 227829,
+        "net": 228441,
         "moved": 1
       },
       "rotation": {
@@ -1976,8 +1976,8 @@
       ],
       "floor": 2,
       "ceiling": 10,
-      "haul": 0.149,
-      "sd": 3.97,
+      "haul": 0.155,
+      "sd": 4.06,
       "pts_last2": 21,
       "xgi_last2": 0.91,
       "eo_top": 20,
@@ -1993,7 +1993,7 @@
       "weather": {
         "temp": 5,
         "rain": 0.0,
-        "wind": 18
+        "wind": 19
       },
       "is_captain": false,
       "is_vice": false,
@@ -2054,12 +2054,12 @@
         "corners": 1,
         "fk": 1
       },
-      "price_mom": 34296,
+      "price_mom": 34213,
       "cost_change_event": 0,
       "price_pred": {
         "dir": "stable",
         "score": 0.28,
-        "net": 34296,
+        "net": 34213,
         "moved": 0
       },
       "rotation": {
@@ -2122,8 +2122,8 @@
       ],
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.057,
-      "sd": 3.05,
+      "haul": 0.058,
+      "sd": 3.16,
       "pts_last2": 16,
       "xgi_last2": 0.22,
       "eo_top": 0,
@@ -2139,7 +2139,7 @@
       "weather": {
         "temp": 5,
         "rain": 0.0,
-        "wind": 18
+        "wind": 19
       },
       "is_captain": false,
       "is_vice": false,
@@ -2200,12 +2200,12 @@
         "corners": null,
         "fk": null
       },
-      "price_mom": -75203,
+      "price_mom": -75906,
       "cost_change_event": 0,
       "price_pred": {
         "dir": "stable",
-        "score": 0.55,
-        "net": -75203,
+        "score": 0.56,
+        "net": -75906,
         "moved": 0
       },
       "rotation": {
@@ -2267,9 +2267,9 @@
         }
       ],
       "floor": 2,
-      "ceiling": 9,
-      "haul": 0.099,
-      "sd": 3.55,
+      "ceiling": 8,
+      "haul": 0.079,
+      "sd": 3.4,
       "pts_last2": 3,
       "xgi_last2": 0.24,
       "eo_top": 0,
@@ -3086,11 +3086,11 @@
       "same": false
     },
     "gw_outlook": {
-      "p10": 39,
-      "p50": 55,
+      "p10": 38,
+      "p50": 56,
       "p90": 76,
-      "mean": 56.4,
-      "sd": 14.5,
+      "mean": 56.6,
+      "sd": 14.6,
       "captain": "Haaland",
       "correlated": true
     },
@@ -3617,56 +3617,56 @@
         "name": "Tavernier",
         "team": "BOU",
         "dir": "fall",
-        "mom": -395320,
+        "mom": -399570,
         "owned": true
       },
       {
         "name": "Evanilson",
         "team": "BOU",
         "dir": "fall",
-        "mom": -490857,
+        "mom": -495682,
         "owned": true
       },
       {
         "name": "Isak",
         "team": "LIV",
         "dir": "fall",
-        "mom": -262185,
+        "mom": -264114,
         "owned": true
       },
       {
         "name": "White",
         "team": "ARS",
         "dir": "rise",
-        "mom": 45134,
+        "mom": 45592,
         "owned": false
       },
       {
         "name": "Havertz",
         "team": "ARS",
         "dir": "rise",
-        "mom": 82056,
+        "mom": 82770,
         "owned": false
       },
       {
         "name": "Alysson",
         "team": "AVL",
         "dir": "rise",
-        "mom": 191400,
+        "mom": 193176,
         "owned": false
       },
       {
         "name": "Lewis-Potter",
         "team": "BRE",
         "dir": "rise",
-        "mom": 49172,
+        "mom": 49495,
         "owned": false
       },
       {
         "name": "Ajer",
         "team": "BRE",
         "dir": "rise",
-        "mom": 76675,
+        "mom": 77585,
         "owned": false
       }
     ],
@@ -3679,7 +3679,7 @@
           "price": 5.2,
           "dir": "rise",
           "score": 1.0,
-          "net": 45134,
+          "net": 45592,
           "moved": 0,
           "owned": false,
           "own": "3.7"
@@ -3691,7 +3691,7 @@
           "price": 7.5,
           "dir": "rise",
           "score": 1.0,
-          "net": 82056,
+          "net": 82770,
           "moved": 1,
           "owned": false,
           "own": "7.2"
@@ -3703,7 +3703,7 @@
           "price": 5.1,
           "dir": "rise",
           "score": 1.0,
-          "net": 191400,
+          "net": 193176,
           "moved": 1,
           "owned": false,
           "own": "3.9"
@@ -3715,7 +3715,7 @@
           "price": 5.7,
           "dir": "rise",
           "score": 1.0,
-          "net": 49172,
+          "net": 49495,
           "moved": 1,
           "owned": false,
           "own": "4.4"
@@ -3727,7 +3727,7 @@
           "price": 4.7,
           "dir": "rise",
           "score": 1.0,
-          "net": 76675,
+          "net": 77585,
           "moved": 0,
           "owned": false,
           "own": "6.8"
@@ -3739,7 +3739,7 @@
           "price": 6.4,
           "dir": "rise",
           "score": 1.0,
-          "net": 188682,
+          "net": 190910,
           "moved": 1,
           "owned": false,
           "own": "4.9"
@@ -3751,7 +3751,7 @@
           "price": 7.9,
           "dir": "rise",
           "score": 1.0,
-          "net": 241638,
+          "net": 244579,
           "moved": 1,
           "owned": false,
           "own": "10.4"
@@ -3763,7 +3763,7 @@
           "price": 5.1,
           "dir": "rise",
           "score": 1.0,
-          "net": 135992,
+          "net": 137268,
           "moved": 1,
           "owned": false,
           "own": "6.2"
@@ -3777,7 +3777,7 @@
           "price": 5.3,
           "dir": "fall",
           "score": 1.0,
-          "net": -24418,
+          "net": -24573,
           "moved": -1,
           "owned": false,
           "own": "3.3"
@@ -3789,7 +3789,7 @@
           "price": 6.3,
           "dir": "fall",
           "score": 1.0,
-          "net": -19133,
+          "net": -19285,
           "moved": 0,
           "owned": false,
           "own": "1.8"
@@ -3801,10 +3801,22 @@
           "price": 6.8,
           "dir": "fall",
           "score": 1.0,
-          "net": -395320,
+          "net": -399570,
           "moved": -1,
           "owned": true,
           "own": "33.7"
+        },
+        {
+          "id": 70,
+          "name": "Kluivert",
+          "team": "BOU",
+          "price": 5.9,
+          "dir": "fall",
+          "score": 1.0,
+          "net": -12160,
+          "moved": 0,
+          "owned": false,
+          "own": "1.3"
         },
         {
           "id": 79,
@@ -3813,10 +3825,10 @@
           "price": 6.7,
           "dir": "fall",
           "score": 1.0,
-          "net": -490857,
+          "net": -495682,
           "moved": -1,
           "owned": true,
-          "own": "28.6"
+          "own": "28.5"
         },
         {
           "id": 82,
@@ -3825,7 +3837,7 @@
           "price": 5.0,
           "dir": "fall",
           "score": 1.0,
-          "net": -81539,
+          "net": -82167,
           "moved": 0,
           "owned": false,
           "own": "5.8"
@@ -3837,7 +3849,7 @@
           "price": 5.8,
           "dir": "fall",
           "score": 1.0,
-          "net": -53189,
+          "net": -53523,
           "moved": 0,
           "owned": false,
           "own": "6.4"
@@ -3849,22 +3861,10 @@
           "price": 5.2,
           "dir": "fall",
           "score": 1.0,
-          "net": -18499,
+          "net": -18629,
           "moved": -1,
           "owned": false,
           "own": "1.5"
-        },
-        {
-          "id": 170,
-          "name": "Emegha",
-          "team": "CHE",
-          "price": 4.9,
-          "dir": "fall",
-          "score": 1.0,
-          "net": -20349,
-          "moved": 0,
-          "owned": false,
-          "own": "0.6"
         }
       ],
       "mine": [
@@ -3872,50 +3872,50 @@
           "name": "De Cuyper",
           "team": "BHA",
           "dir": "rise",
-          "score": 0.31,
-          "net": 119739
+          "score": 0.32,
+          "net": 120839
         },
         {
           "name": "Jacquet",
           "team": "LIV",
           "dir": "rise",
           "score": 1.0,
-          "net": 70849
+          "net": 71889
         },
         {
           "name": "Tavernier",
           "team": "BOU",
           "dir": "fall",
           "score": 1.0,
-          "net": -395320
+          "net": -399570
         },
         {
           "name": "Evanilson",
           "team": "BOU",
           "dir": "fall",
           "score": 1.0,
-          "net": -490857
+          "net": -495682
         },
         {
           "name": "Isak",
           "team": "LIV",
           "dir": "fall",
           "score": 1.0,
-          "net": -262185
+          "net": -264114
         },
         {
           "name": "Haaland",
           "team": "MCI",
           "dir": "rise",
           "score": 0.08,
-          "net": 43596
+          "net": 43369
         },
         {
           "name": "Barnes",
           "team": "NEW",
           "dir": "rise",
           "score": 1.0,
-          "net": 227829
+          "net": 228441
         }
       ]
     },
@@ -4175,7 +4175,7 @@
         "team": "FC 2027",
         "total": 903,
         "gap": 3,
-        "hold": 0.62,
+        "hold": 0.63,
         "xi_mean": 52.7,
         "captain": "Haaland",
         "cap_differs": false,
@@ -4994,13 +4994,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": 10114,
+        "net": 10231,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 6,
       "haul": 0.0,
-      "sd": 2.05,
+      "sd": 2.06,
       "xpts5": 19.0,
       "fdr3": 2.0,
       "form_rising": false,
@@ -5104,13 +5104,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -259,
+        "net": -260,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.36,
+      "sd": 0.51,
       "xpts5": 0.3,
       "fdr3": 2.0,
       "form_rising": false,
@@ -5330,7 +5330,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 1.19,
+      "sd": 1.21,
       "xpts5": 1.3,
       "fdr3": 3.3,
       "form_rising": false,
@@ -5433,14 +5433,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.05,
-        "net": 1390,
+        "score": 0.06,
+        "net": 1531,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 7,
       "haul": 0.0,
-      "sd": 2.12,
+      "sd": 2.17,
       "xpts5": 17.1,
       "fdr3": 3.3,
       "form_rising": true,
@@ -5544,7 +5544,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -302,
+        "net": -305,
         "moved": 0
       },
       "floor": 0,
@@ -5653,14 +5653,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.09,
-        "net": -2488,
+        "score": 0.1,
+        "net": -2553,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 6,
       "haul": 0.0,
-      "sd": 1.95,
+      "sd": 1.96,
       "xpts5": 15.4,
       "fdr3": 2.7,
       "form_rising": false,
@@ -5763,8 +5763,8 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.19,
-        "net": -3749,
+        "score": 0.2,
+        "net": -3779,
         "moved": 0
       },
       "floor": 0,
@@ -5874,7 +5874,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -61,
+        "net": -62,
         "moved": 0
       },
       "floor": 0,
@@ -5984,7 +5984,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -81539,
+        "net": -82167,
         "moved": 0
       },
       "floor": 0,
@@ -6093,14 +6093,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.6,
-        "net": 7145,
+        "score": 0.61,
+        "net": 7312,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
-      "haul": 0.003,
-      "sd": 1.32,
+      "haul": 0.0,
+      "sd": 1.29,
       "xpts5": 1.1,
       "fdr3": 2.0,
       "form_rising": false,
@@ -6204,7 +6204,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 69,
+        "net": 72,
         "moved": 0
       },
       "floor": 0,
@@ -6226,7 +6226,7 @@
       "price": 5.0,
       "xpts": 4.3,
       "xpts_h": 13.2,
-      "own": "28.7",
+      "own": "28.8",
       "owned": false,
       "next": {
         "opp": "FUL",
@@ -6314,13 +6314,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 0.39,
-        "net": 76606,
+        "net": 77318,
         "moved": 1
       },
       "floor": 2,
       "ceiling": 7,
-      "haul": 0.002,
-      "sd": 2.16,
+      "haul": 0.003,
+      "sd": 2.18,
       "xpts5": 21.2,
       "fdr3": 2.3,
       "form_rising": false,
@@ -6424,7 +6424,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.22,
-        "net": -4527,
+        "net": -4573,
         "moved": 0
       },
       "floor": 0,
@@ -6533,8 +6533,8 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.55,
-        "net": 12138,
+        "score": 0.56,
+        "net": 12251,
         "moved": 0
       },
       "floor": 1,
@@ -6644,13 +6644,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -909,
+        "net": -919,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.0,
-      "sd": 1.21,
+      "sd": 1.18,
       "xpts5": 2.8,
       "fdr3": 2.3,
       "form_rising": false,
@@ -6754,7 +6754,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 73,
+        "net": 71,
         "moved": 0
       },
       "floor": 0,
@@ -6864,13 +6864,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.12,
-        "net": 1451,
+        "net": 1441,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 6,
       "haul": 0.0,
-      "sd": 1.71,
+      "sd": 1.74,
       "xpts5": 14.3,
       "fdr3": 3.3,
       "form_rising": false,
@@ -7083,8 +7083,8 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.03,
-        "net": -417,
+        "score": 0.04,
+        "net": -422,
         "moved": 0
       },
       "floor": 0,
@@ -7194,7 +7194,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -926,
+        "net": -943,
         "moved": 0
       },
       "floor": 1,
@@ -7304,13 +7304,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -238,
+        "net": -239,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
       "haul": 0.0,
-      "sd": 1.52,
+      "sd": 1.51,
       "xpts5": 4.2,
       "fdr3": 3.7,
       "form_rising": false,
@@ -7414,7 +7414,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.12,
-        "net": -1414,
+        "net": -1430,
         "moved": 0
       },
       "floor": 0,
@@ -7524,7 +7524,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 93,
+        "net": 98,
         "moved": 0
       },
       "floor": 0,
@@ -7634,13 +7634,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.14,
-        "net": -7598,
+        "net": -7482,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 7,
       "haul": 0.005,
-      "sd": 2.25,
+      "sd": 2.22,
       "xpts5": 17.8,
       "fdr3": 3.3,
       "form_rising": false,
@@ -7744,7 +7744,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 124,
+        "net": 122,
         "moved": 0
       },
       "floor": 0,
@@ -7854,7 +7854,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -26,
+        "net": -27,
         "moved": 0
       },
       "floor": 0,
@@ -7964,7 +7964,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.14,
-        "net": 1699,
+        "net": 1707,
         "moved": 0
       },
       "floor": 0,
@@ -8074,13 +8074,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.12,
-        "net": -2948,
+        "net": -2956,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 6,
       "haul": 0.0,
-      "sd": 2.05,
+      "sd": 2.06,
       "xpts5": 16.8,
       "fdr3": 3.7,
       "form_rising": true,
@@ -8184,7 +8184,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.17,
-        "net": -2028,
+        "net": -2041,
         "moved": 0
       },
       "floor": 0,
@@ -8294,7 +8294,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 44,
+        "net": 43,
         "moved": 0
       },
       "floor": 0,
@@ -8404,7 +8404,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.12,
-        "net": -1465,
+        "net": -1485,
         "moved": 0
       },
       "floor": 0,
@@ -8514,7 +8514,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -15,
+        "net": -17,
         "moved": 0
       },
       "floor": 0,
@@ -8624,13 +8624,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.26,
-        "net": 26362,
+        "net": 26410,
         "moved": 0
       },
       "floor": 3,
       "ceiling": 7,
-      "haul": 0.002,
-      "sd": 2.17,
+      "haul": 0.001,
+      "sd": 2.26,
       "xpts5": 22.2,
       "fdr3": 3.3,
       "form_rising": false,
@@ -8734,13 +8734,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 72,
+        "net": 98,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 5,
       "haul": 0.0,
-      "sd": 1.85,
+      "sd": 1.82,
       "xpts5": 10.7,
       "fdr3": 3.7,
       "form_rising": false,
@@ -8844,7 +8844,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.27,
-        "net": -5204,
+        "net": -5254,
         "moved": 0
       },
       "floor": 0,
@@ -8954,7 +8954,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -505,
+        "net": -512,
         "moved": 0
       },
       "floor": 0,
@@ -9064,13 +9064,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -158,
+        "net": -165,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
       "haul": 0.0,
-      "sd": 1.59,
+      "sd": 1.56,
       "xpts5": 3.9,
       "fdr3": 3.7,
       "form_rising": false,
@@ -9174,13 +9174,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.52,
-        "net": 40431,
+        "net": 40514,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 7,
       "haul": 0.0,
-      "sd": 2.03,
+      "sd": 2.02,
       "xpts5": 21.0,
       "fdr3": 3.0,
       "form_rising": true,
@@ -9503,14 +9503,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.11,
-        "net": 3869,
+        "score": 0.12,
+        "net": 3886,
         "moved": 0
       },
       "floor": 2,
-      "ceiling": 6,
+      "ceiling": 7,
       "haul": 0.0,
-      "sd": 2.09,
+      "sd": 2.05,
       "xpts5": 19.1,
       "fdr3": 2.7,
       "form_rising": true,
@@ -9724,7 +9724,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -981,
+        "net": -988,
         "moved": 0
       },
       "floor": 0,
@@ -9834,7 +9834,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -1,
+        "net": -3,
         "moved": 0
       },
       "floor": 0,
@@ -9944,7 +9944,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -86,
+        "net": -87,
         "moved": 0
       },
       "floor": 0,
@@ -10054,13 +10054,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.4,
-        "net": -17033,
+        "net": -17258,
         "moved": -1
       },
       "floor": 1,
       "ceiling": 6,
       "haul": 0.0,
-      "sd": 1.91,
+      "sd": 1.89,
       "xpts5": 17.0,
       "fdr3": 3.0,
       "form_rising": false,
@@ -10274,7 +10274,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -19,
+        "net": -20,
         "moved": 0
       },
       "floor": 0,
@@ -10494,13 +10494,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.25,
-        "net": -9989,
+        "net": -10051,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 7,
       "haul": 0.0,
-      "sd": 1.99,
+      "sd": 2.09,
       "xpts5": 15.1,
       "fdr3": 2.7,
       "form_rising": false,
@@ -10604,7 +10604,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 64,
+        "net": 66,
         "moved": 0
       },
       "floor": 0,
@@ -10714,7 +10714,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -951,
+        "net": -954,
         "moved": 0
       },
       "floor": 0,
@@ -10824,7 +10824,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -70,
+        "net": -74,
         "moved": 0
       },
       "floor": 0,
@@ -11043,14 +11043,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.36,
-        "net": -4357,
+        "score": 0.37,
+        "net": -4463,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 7,
       "haul": 0.0,
-      "sd": 2.02,
+      "sd": 2.1,
       "xpts5": 18.6,
       "fdr3": 3.3,
       "form_rising": false,
@@ -11154,13 +11154,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.12,
-        "net": -1465,
+        "net": -1477,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 6,
       "haul": 0.0,
-      "sd": 1.97,
+      "sd": 1.86,
       "xpts5": 16.3,
       "fdr3": 2.7,
       "form_rising": false,
@@ -11484,7 +11484,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -946,
+        "net": -949,
         "moved": 0
       },
       "floor": 0,
@@ -11594,13 +11594,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.16,
-        "net": -18384,
+        "net": -18563,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 7,
       "haul": 0.0,
-      "sd": 2.14,
+      "sd": 2.12,
       "xpts5": 18.7,
       "fdr3": 4.0,
       "form_rising": false,
@@ -11704,7 +11704,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -3389,
+        "net": -3436,
         "moved": 0
       },
       "floor": 0,
@@ -11814,7 +11814,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -30,
+        "net": -29,
         "moved": 0
       },
       "floor": 0,
@@ -11923,14 +11923,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.21,
-        "net": -3157,
+        "score": 0.2,
+        "net": -3102,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 6,
       "haul": 0.0,
-      "sd": 1.88,
+      "sd": 1.9,
       "xpts5": 16.0,
       "fdr3": 3.0,
       "form_rising": false,
@@ -12034,7 +12034,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -42,
+        "net": -41,
         "moved": 0
       },
       "floor": 0,
@@ -12143,14 +12143,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.33,
-        "net": 71241,
+        "score": 0.34,
+        "net": 71712,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 10,
-      "haul": 0.116,
-      "sd": 3.86,
+      "haul": 0.113,
+      "sd": 3.83,
       "xpts5": 23.1,
       "fdr3": 2.0,
       "form_rising": false,
@@ -12253,14 +12253,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.56,
-        "net": -6772,
+        "score": 0.57,
+        "net": -6841,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.019,
-      "sd": 2.59,
+      "haul": 0.017,
+      "sd": 2.53,
       "xpts5": 8.8,
       "fdr3": 2.0,
       "form_rising": false,
@@ -12368,9 +12368,9 @@
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 1,
-      "haul": 0.004,
-      "sd": 1.53,
+      "ceiling": 2,
+      "haul": 0.003,
+      "sd": 1.38,
       "xpts5": 3.0,
       "fdr3": 2.0,
       "form_rising": false,
@@ -12473,14 +12473,14 @@
       },
       "price_pred": {
         "dir": "fall",
-        "score": 0.84,
-        "net": -219329,
+        "score": 0.85,
+        "net": -221070,
         "moved": -1
       },
       "floor": 1,
       "ceiling": 8,
-      "haul": 0.077,
-      "sd": 3.5,
+      "haul": 0.069,
+      "sd": 3.47,
       "xpts5": 18.0,
       "fdr3": 2.0,
       "form_rising": true,
@@ -12584,13 +12584,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.59,
-        "net": 7063,
+        "net": 7120,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.003,
-      "sd": 1.67,
+      "haul": 0.001,
+      "sd": 1.7,
       "xpts5": 4.6,
       "fdr3": 2.0,
       "form_rising": true,
@@ -12694,13 +12694,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 45134,
+        "net": 45592,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 7,
-      "haul": 0.036,
-      "sd": 3.02,
+      "ceiling": 6,
+      "haul": 0.037,
+      "sd": 2.99,
       "xpts5": 13.2,
       "fdr3": 2.0,
       "form_rising": true,
@@ -12804,13 +12804,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.09,
-        "net": -1059,
+        "net": -1066,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 2,
+      "ceiling": 1,
       "haul": 0.0,
-      "sd": 1.23,
+      "sd": 1.21,
       "xpts5": 2.2,
       "fdr3": 2.0,
       "form_rising": false,
@@ -12913,14 +12913,14 @@
       },
       "price_pred": {
         "dir": "fall",
-        "score": 0.69,
-        "net": -77577,
+        "score": 0.7,
+        "net": -78057,
         "moved": -1
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.025,
-      "sd": 2.73,
+      "haul": 0.032,
+      "sd": 2.91,
       "xpts5": 15.9,
       "fdr3": 2.0,
       "form_rising": false,
@@ -13024,13 +13024,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -1687,
+        "net": -1656,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.01,
-      "sd": 2.64,
+      "haul": 0.007,
+      "sd": 2.52,
       "xpts5": 10.7,
       "fdr3": 3.3,
       "form_rising": true,
@@ -13134,13 +13134,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -151,
+        "net": -152,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.002,
-      "sd": 2.12,
+      "haul": 0.001,
+      "sd": 2.14,
       "xpts5": 6.5,
       "fdr3": 3.3,
       "form_rising": true,
@@ -13244,13 +13244,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": 967,
+        "net": 1008,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 7,
-      "haul": 0.044,
-      "sd": 3.2,
+      "ceiling": 8,
+      "haul": 0.056,
+      "sd": 3.27,
       "xpts5": 14.2,
       "fdr3": 3.3,
       "form_rising": true,
@@ -13353,14 +13353,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.34,
-        "net": 4049,
+        "score": 0.35,
+        "net": 4157,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 8,
-      "haul": 0.043,
-      "sd": 3.05,
+      "ceiling": 7,
+      "haul": 0.041,
+      "sd": 2.96,
       "xpts5": 15.5,
       "fdr3": 3.3,
       "form_rising": true,
@@ -13463,8 +13463,8 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.59,
-        "net": -7080,
+        "score": 0.6,
+        "net": -7149,
         "moved": 0
       },
       "floor": 0,
@@ -13574,13 +13574,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 9,
+        "net": 8,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 4,
-      "haul": 0.0,
-      "sd": 1.86,
+      "ceiling": 3,
+      "haul": 0.001,
+      "sd": 1.75,
       "xpts5": 2.8,
       "fdr3": 3.3,
       "form_rising": false,
@@ -13684,7 +13684,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -94,
+        "net": -92,
         "moved": 0
       },
       "floor": 0,
@@ -13794,13 +13794,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -126,
+        "net": -127,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.002,
-      "sd": 2.25,
+      "haul": 0.0,
+      "sd": 2.19,
       "xpts5": 5.3,
       "fdr3": 3.3,
       "form_rising": true,
@@ -13904,13 +13904,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": 945,
+        "net": 971,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.008,
-      "sd": 2.29,
+      "haul": 0.004,
+      "sd": 2.33,
       "xpts5": 7.1,
       "fdr3": 3.3,
       "form_rising": true,
@@ -14124,13 +14124,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 0.5,
-        "net": 46222,
+        "net": 45989,
         "moved": 1
       },
-      "floor": 2,
+      "floor": 3,
       "ceiling": 8,
-      "haul": 0.04,
-      "sd": 2.73,
+      "haul": 0.045,
+      "sd": 2.83,
       "xpts5": 21.9,
       "fdr3": 2.7,
       "form_rising": true,
@@ -14233,14 +14233,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.6,
-        "net": -13687,
+        "score": 0.61,
+        "net": -13860,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 6,
-      "haul": 0.017,
-      "sd": 2.53,
+      "ceiling": 7,
+      "haul": 0.023,
+      "sd": 2.61,
       "xpts5": 15.6,
       "fdr3": 2.7,
       "form_rising": false,
@@ -14344,13 +14344,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -78,
+        "net": -79,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 1.06,
+      "sd": 1.05,
       "xpts5": 0.9,
       "fdr3": 2.7,
       "form_rising": true,
@@ -14454,7 +14454,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 43,
+        "net": 45,
         "moved": 0
       },
       "floor": 0,
@@ -14564,13 +14564,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 94,
+        "net": 85,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 6,
-      "haul": 0.015,
-      "sd": 2.44,
+      "haul": 0.02,
+      "sd": 2.51,
       "xpts5": 13.7,
       "fdr3": 2.7,
       "form_rising": true,
@@ -14784,13 +14784,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -218,
+        "net": -224,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.36,
+      "sd": 0.38,
       "xpts5": 0.0,
       "fdr3": 2.7,
       "form_rising": false,
@@ -14894,13 +14894,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 0.7,
-        "net": 36473,
+        "net": 36535,
         "moved": 1
       },
       "floor": 2,
-      "ceiling": 8,
-      "haul": 0.079,
-      "sd": 3.37,
+      "ceiling": 9,
+      "haul": 0.093,
+      "sd": 3.42,
       "xpts5": 23.6,
       "fdr3": 2.7,
       "form_rising": true,
@@ -15114,7 +15114,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -971,
+        "net": -977,
         "moved": 0
       },
       "floor": 0,
@@ -15224,13 +15224,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.66,
-        "net": 7905,
+        "net": 7947,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.013,
-      "sd": 2.62,
+      "haul": 0.018,
+      "sd": 2.72,
       "xpts5": 12.1,
       "fdr3": 2.0,
       "form_rising": true,
@@ -15334,13 +15334,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 76675,
+        "net": 77585,
         "moved": 0
       },
       "floor": 2,
-      "ceiling": 8,
-      "haul": 0.062,
-      "sd": 3.23,
+      "ceiling": 9,
+      "haul": 0.083,
+      "sd": 3.4,
       "xpts5": 20.2,
       "fdr3": 2.0,
       "form_rising": false,
@@ -15443,14 +15443,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.63,
-        "net": 32066,
+        "score": 0.64,
+        "net": 32412,
         "moved": 0
       },
-      "floor": 2,
+      "floor": 1,
       "ceiling": 8,
-      "haul": 0.077,
-      "sd": 3.46,
+      "haul": 0.069,
+      "sd": 3.14,
       "xpts5": 17.7,
       "fdr3": 2.0,
       "form_rising": false,
@@ -15554,7 +15554,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -150,
+        "net": -151,
         "moved": 0
       },
       "floor": 0,
@@ -15774,7 +15774,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 9,
+        "net": 11,
         "moved": 0
       },
       "floor": 0,
@@ -15884,7 +15884,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.11,
-        "net": -1308,
+        "net": -1314,
         "moved": 0
       },
       "floor": 0,
@@ -15994,13 +15994,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 122,
+        "net": 124,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 1,
-      "haul": 0.001,
-      "sd": 1.11,
+      "ceiling": 2,
+      "haul": 0.002,
+      "sd": 1.38,
       "xpts5": 3.0,
       "fdr3": 2.0,
       "form_rising": false,
@@ -16104,7 +16104,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 61,
+        "net": 64,
         "moved": 0
       },
       "floor": 0,
@@ -16214,13 +16214,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.31,
-        "net": 3725,
+        "net": 3761,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 6,
-      "haul": 0.017,
-      "sd": 2.72,
+      "haul": 0.019,
+      "sd": 2.77,
       "xpts5": 14.8,
       "fdr3": 2.3,
       "form_rising": false,
@@ -16323,14 +16323,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.26,
-        "net": 3156,
+        "score": 0.27,
+        "net": 3212,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.031,
-      "sd": 2.85,
+      "haul": 0.028,
+      "sd": 2.89,
       "xpts5": 17.1,
       "fdr3": 2.3,
       "form_rising": true,
@@ -16433,14 +16433,14 @@
       },
       "price_pred": {
         "dir": "rise",
-        "score": 0.31,
-        "net": 119739,
+        "score": 0.32,
+        "net": 120839,
         "moved": 1
       },
       "floor": 2,
       "ceiling": 12,
-      "haul": 0.174,
-      "sd": 4.3,
+      "haul": 0.188,
+      "sd": 4.46,
       "xpts5": 29.6,
       "fdr3": 2.3,
       "form_rising": true,
@@ -16544,7 +16544,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.45,
-        "net": -5355,
+        "net": -5391,
         "moved": -1
       },
       "floor": 0,
@@ -16654,7 +16654,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -10,
+        "net": -9,
         "moved": 0
       },
       "floor": 0,
@@ -16764,13 +16764,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -247,
+        "net": -249,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.018,
-      "sd": 2.7,
+      "haul": 0.017,
+      "sd": 2.67,
       "xpts5": 8.8,
       "fdr3": 2.3,
       "form_rising": false,
@@ -16874,13 +16874,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -67,
+        "net": -66,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.99,
+      "sd": 1.11,
       "xpts5": 1.4,
       "fdr3": 2.3,
       "form_rising": false,
@@ -16984,13 +16984,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -41,
+        "net": -40,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.001,
-      "sd": 1.86,
+      "haul": 0.004,
+      "sd": 1.96,
       "xpts5": 4.6,
       "fdr3": 2.3,
       "form_rising": true,
@@ -17094,13 +17094,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.09,
-        "net": 1034,
+        "net": 1042,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.015,
-      "sd": 2.75,
+      "haul": 0.019,
+      "sd": 2.82,
       "xpts5": 9.7,
       "fdr3": 2.3,
       "form_rising": true,
@@ -17204,13 +17204,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.45,
-        "net": 46083,
+        "net": 46413,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.07,
-      "sd": 3.19,
+      "haul": 0.078,
+      "sd": 3.43,
       "xpts5": 24.2,
       "fdr3": 2.3,
       "form_rising": false,
@@ -17319,8 +17319,8 @@
       },
       "floor": 0,
       "ceiling": 0,
-      "haul": 0.0,
-      "sd": 1.31,
+      "haul": 0.002,
+      "sd": 1.45,
       "xpts5": 2.0,
       "fdr3": 2.3,
       "form_rising": true,
@@ -17424,7 +17424,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.14,
-        "net": -2739,
+        "net": -2754,
         "moved": 0
       },
       "floor": 0,
@@ -17534,13 +17534,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 97,
+        "net": 101,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
       "haul": 0.005,
-      "sd": 1.94,
+      "sd": 1.89,
       "xpts5": 5.9,
       "fdr3": 2.3,
       "form_rising": false,
@@ -17644,13 +17644,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -357,
+        "net": -363,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 6,
-      "haul": 0.007,
-      "sd": 2.44,
+      "ceiling": 5,
+      "haul": 0.009,
+      "sd": 2.42,
       "xpts5": 8.5,
       "fdr3": 2.3,
       "form_rising": true,
@@ -17754,7 +17754,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.07,
-        "net": -879,
+        "net": -891,
         "moved": 0
       },
       "floor": 0,
@@ -17863,8 +17863,8 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.22,
-        "net": -2657,
+        "score": 0.23,
+        "net": -2737,
         "moved": 0
       },
       "floor": 0,
@@ -17886,7 +17886,7 @@
       "price": 4.5,
       "xpts": 2.2,
       "xpts_h": 6.7,
-      "own": "0.6",
+      "own": "0.7",
       "owned": false,
       "next": {
         "opp": "COV",
@@ -17974,13 +17974,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.62,
-        "net": 7387,
+        "net": 7500,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 6,
-      "haul": 0.008,
-      "sd": 2.28,
+      "haul": 0.009,
+      "sd": 2.24,
       "xpts5": 11.5,
       "fdr3": 2.3,
       "form_rising": false,
@@ -18084,13 +18084,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": 956,
+        "net": 969,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.002,
-      "sd": 1.53,
+      "haul": 0.001,
+      "sd": 1.57,
       "xpts5": 4.0,
       "fdr3": 2.3,
       "form_rising": false,
@@ -18194,13 +18194,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 307,
+        "net": 323,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 5,
-      "haul": 0.017,
-      "sd": 2.45,
+      "haul": 0.011,
+      "sd": 2.41,
       "xpts5": 8.9,
       "fdr3": 2.3,
       "form_rising": false,
@@ -18414,13 +18414,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.16,
-        "net": 1935,
+        "net": 1951,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 5,
-      "haul": 0.007,
-      "sd": 2.26,
+      "haul": 0.006,
+      "sd": 2.15,
       "xpts5": 9.0,
       "fdr3": 2.3,
       "form_rising": false,
@@ -18634,13 +18634,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -374,
+        "net": -387,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 7,
-      "haul": 0.029,
-      "sd": 2.58,
+      "haul": 0.016,
+      "sd": 2.41,
       "xpts5": 14.8,
       "fdr3": 3.3,
       "form_rising": false,
@@ -18744,13 +18744,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.2,
-        "net": -8064,
+        "net": -8188,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.038,
-      "sd": 2.63,
+      "haul": 0.032,
+      "sd": 2.64,
       "xpts5": 16.7,
       "fdr3": 3.3,
       "form_rising": false,
@@ -18854,13 +18854,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -2629,
+        "net": -2662,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 5,
       "haul": 0.005,
-      "sd": 2.09,
+      "sd": 2.1,
       "xpts5": 11.1,
       "fdr3": 3.3,
       "form_rising": false,
@@ -18964,12 +18964,12 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.3,
-        "net": -3574,
+        "net": -3616,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.018,
+      "haul": 0.011,
       "sd": 2.45,
       "xpts5": 9.7,
       "fdr3": 3.3,
@@ -19074,13 +19074,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -141,
+        "net": -143,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.12,
+      "sd": 0.2,
       "xpts5": 0.0,
       "fdr3": 3.3,
       "form_rising": false,
@@ -19294,13 +19294,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -78,
+        "net": -83,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.26,
+      "sd": 0.09,
       "xpts5": 0.0,
       "fdr3": 3.3,
       "form_rising": false,
@@ -19404,7 +19404,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -143,
+        "net": -151,
         "moved": 0
       },
       "floor": 0,
@@ -19514,13 +19514,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.11,
-        "net": 1302,
+        "net": 1309,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.003,
-      "sd": 1.67,
+      "haul": 0.001,
+      "sd": 1.64,
       "xpts5": 3.7,
       "fdr3": 3.3,
       "form_rising": true,
@@ -19623,14 +19623,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.04,
-        "net": 421,
+        "score": 0.03,
+        "net": 417,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.022,
-      "sd": 2.53,
+      "haul": 0.021,
+      "sd": 2.6,
       "xpts5": 10.9,
       "fdr3": 3.3,
       "form_rising": false,
@@ -19733,14 +19733,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.01,
-        "net": 60,
+        "score": 0.0,
+        "net": 55,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 7,
-      "haul": 0.026,
-      "sd": 2.73,
+      "ceiling": 6,
+      "haul": 0.016,
+      "sd": 2.51,
       "xpts5": 11.4,
       "fdr3": 3.7,
       "form_rising": true,
@@ -19844,13 +19844,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -949,
+        "net": -964,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 7,
-      "haul": 0.013,
-      "sd": 2.2,
+      "haul": 0.012,
+      "sd": 2.16,
       "xpts5": 14.5,
       "fdr3": 3.7,
       "form_rising": true,
@@ -19954,13 +19954,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -509,
+        "net": -512,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
       "haul": 0.003,
-      "sd": 1.99,
+      "sd": 2.03,
       "xpts5": 8.8,
       "fdr3": 3.7,
       "form_rising": true,
@@ -20064,13 +20064,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -22417,
+        "net": -22585,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.006,
-      "sd": 1.99,
+      "haul": 0.007,
+      "sd": 1.97,
       "xpts5": 5.5,
       "fdr3": 3.7,
       "form_rising": false,
@@ -20284,13 +20284,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 83,
+        "net": 82,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.001,
-      "sd": 1.69,
+      "haul": 0.0,
+      "sd": 1.73,
       "xpts5": 4.2,
       "fdr3": 3.7,
       "form_rising": true,
@@ -20400,7 +20400,7 @@
       "floor": 0,
       "ceiling": 1,
       "haul": 0.0,
-      "sd": 1.0,
+      "sd": 1.01,
       "xpts5": 1.5,
       "fdr3": 3.7,
       "form_rising": false,
@@ -20504,13 +20504,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -498,
+        "net": -504,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.031,
-      "sd": 2.76,
+      "haul": 0.032,
+      "sd": 2.88,
       "xpts5": 10.5,
       "fdr3": 3.7,
       "form_rising": true,
@@ -20614,7 +20614,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -92,
+        "net": -94,
         "moved": 0
       },
       "floor": 0,
@@ -20724,7 +20724,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -687,
+        "net": -697,
         "moved": 0
       },
       "floor": 0,
@@ -20834,13 +20834,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.05,
-        "net": -3642,
+        "net": -3444,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.009,
-      "sd": 2.6,
+      "haul": 0.007,
+      "sd": 2.61,
       "xpts5": 15.7,
       "fdr3": 3.3,
       "form_rising": true,
@@ -20943,14 +20943,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.43,
-        "net": 7336,
+        "score": 0.44,
+        "net": 7579,
         "moved": 0
       },
       "floor": 3,
       "ceiling": 8,
-      "haul": 0.047,
-      "sd": 3.05,
+      "haul": 0.052,
+      "sd": 3.07,
       "xpts5": 20.8,
       "fdr3": 3.3,
       "form_rising": false,
@@ -21054,13 +21054,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -663,
+        "net": -671,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.002,
-      "sd": 2.06,
+      "haul": 0.001,
+      "sd": 1.98,
       "xpts5": 4.1,
       "fdr3": 3.3,
       "form_rising": false,
@@ -21164,13 +21164,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -311,
+        "net": -308,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.01,
-      "sd": 2.57,
+      "haul": 0.012,
+      "sd": 2.66,
       "xpts5": 7.6,
       "fdr3": 3.3,
       "form_rising": false,
@@ -21273,14 +21273,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.26,
-        "net": -3731,
+        "score": 0.25,
+        "net": -3682,
         "moved": 0
       },
       "floor": 2,
-      "ceiling": 7,
-      "haul": 0.022,
-      "sd": 2.73,
+      "ceiling": 8,
+      "haul": 0.031,
+      "sd": 2.74,
       "xpts5": 15.4,
       "fdr3": 3.3,
       "form_rising": false,
@@ -21383,14 +21383,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.2,
-        "net": -2452,
+        "score": 0.21,
+        "net": -2462,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.008,
-      "sd": 2.3,
+      "haul": 0.003,
+      "sd": 2.34,
       "xpts5": 5.5,
       "fdr3": 3.3,
       "form_rising": false,
@@ -21494,13 +21494,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 16,
+        "net": 14,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.0,
-      "sd": 1.28,
+      "sd": 1.47,
       "xpts5": 2.5,
       "fdr3": 3.7,
       "form_rising": true,
@@ -21604,7 +21604,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -12614,
+        "net": -12737,
         "moved": 0
       },
       "floor": 0,
@@ -21720,7 +21720,7 @@
       "floor": 0,
       "ceiling": 1,
       "haul": 0.0,
-      "sd": 1.21,
+      "sd": 1.32,
       "xpts5": 2.0,
       "fdr3": 3.7,
       "form_rising": false,
@@ -21824,13 +21824,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -55,
+        "net": -51,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 4,
-      "haul": 0.002,
-      "sd": 2.27,
+      "ceiling": 6,
+      "haul": 0.007,
+      "sd": 2.45,
       "xpts5": 8.4,
       "fdr3": 3.7,
       "form_rising": false,
@@ -21934,13 +21934,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -758,
+        "net": -754,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 6,
       "haul": 0.011,
-      "sd": 2.37,
+      "sd": 2.34,
       "xpts5": 13.7,
       "fdr3": 3.7,
       "form_rising": false,
@@ -22043,14 +22043,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.26,
-        "net": -3151,
+        "score": 0.27,
+        "net": -3189,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.022,
-      "sd": 2.67,
+      "haul": 0.016,
+      "sd": 2.49,
       "xpts5": 11.5,
       "fdr3": 3.7,
       "form_rising": true,
@@ -22154,7 +22154,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.05,
-        "net": -645,
+        "net": -648,
         "moved": 0
       },
       "floor": 0,
@@ -22264,13 +22264,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.14,
-        "net": -1644,
+        "net": -1663,
         "moved": -1
       },
-      "floor": 1,
+      "floor": 2,
       "ceiling": 7,
-      "haul": 0.014,
-      "sd": 2.48,
+      "haul": 0.023,
+      "sd": 2.57,
       "xpts5": 16.0,
       "fdr3": 3.7,
       "form_rising": true,
@@ -22374,13 +22374,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.21,
-        "net": -7129,
+        "net": -7233,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.022,
-      "sd": 2.66,
+      "haul": 0.016,
+      "sd": 2.56,
       "xpts5": 18.4,
       "fdr3": 3.3,
       "form_rising": true,
@@ -22484,7 +22484,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -51,
+        "net": -55,
         "moved": 0
       },
       "floor": 0,
@@ -22593,14 +22593,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.04,
-        "net": 2963,
+        "score": 0.03,
+        "net": 2899,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.046,
-      "sd": 2.95,
+      "haul": 0.058,
+      "sd": 3.05,
       "xpts5": 20.2,
       "fdr3": 3.3,
       "form_rising": false,
@@ -22704,7 +22704,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.09,
-        "net": -1035,
+        "net": -1070,
         "moved": 0
       },
       "floor": 0,
@@ -22814,13 +22814,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -13882,
+        "net": -13981,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 5,
-      "haul": 0.001,
-      "sd": 2.0,
+      "ceiling": 6,
+      "haul": 0.003,
+      "sd": 2.25,
       "xpts5": 5.7,
       "fdr3": 3.3,
       "form_rising": true,
@@ -22924,7 +22924,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 26,
+        "net": 27,
         "moved": 0
       },
       "floor": 0,
@@ -23034,13 +23034,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -44,
+        "net": -45,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.92,
+      "sd": 0.93,
       "xpts5": 0.5,
       "fdr3": 3.3,
       "form_rising": true,
@@ -23144,7 +23144,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -766,
+        "net": -767,
         "moved": 0
       },
       "floor": 0,
@@ -23254,13 +23254,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -394,
+        "net": -403,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 5,
       "haul": 0.0,
-      "sd": 2.22,
+      "sd": 2.27,
       "xpts5": 6.3,
       "fdr3": 3.3,
       "form_rising": false,
@@ -23370,7 +23370,7 @@
       "floor": 2,
       "ceiling": 8,
       "haul": 0.033,
-      "sd": 3.02,
+      "sd": 2.94,
       "xpts5": 18.4,
       "fdr3": 3.3,
       "form_rising": true,
@@ -23474,12 +23474,12 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -351,
+        "net": -347,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.003,
+      "haul": 0.001,
       "sd": 1.89,
       "xpts5": 4.7,
       "fdr3": 3.3,
@@ -23583,14 +23583,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.24,
-        "net": -13710,
+        "score": 0.25,
+        "net": -13843,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 6,
-      "haul": 0.022,
-      "sd": 2.48,
+      "ceiling": 7,
+      "haul": 0.025,
+      "sd": 2.61,
       "xpts5": 12.9,
       "fdr3": 3.7,
       "form_rising": false,
@@ -23694,13 +23694,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 86,
+        "net": 88,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.7,
+      "sd": 0.8,
       "xpts5": 0.6,
       "fdr3": 3.7,
       "form_rising": false,
@@ -23804,13 +23804,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.29,
-        "net": -4409,
+        "net": -4457,
         "moved": 0
       },
-      "floor": 1,
+      "floor": 2,
       "ceiling": 6,
-      "haul": 0.018,
-      "sd": 2.4,
+      "haul": 0.022,
+      "sd": 2.37,
       "xpts5": 14.6,
       "fdr3": 3.7,
       "form_rising": false,
@@ -23913,14 +23913,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.81,
-        "net": -27456,
+        "score": 0.82,
+        "net": -27568,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 8,
-      "haul": 0.061,
-      "sd": 3.25,
+      "haul": 0.058,
+      "sd": 3.17,
       "xpts5": 14.4,
       "fdr3": 3.7,
       "form_rising": false,
@@ -24024,13 +24024,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.09,
-        "net": 1108,
+        "net": 1093,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.002,
-      "sd": 1.83,
+      "haul": 0.003,
+      "sd": 1.91,
       "xpts5": 5.8,
       "fdr3": 3.7,
       "form_rising": true,
@@ -24134,7 +24134,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.11,
-        "net": -1359,
+        "net": -1369,
         "moved": 0
       },
       "floor": 0,
@@ -24244,13 +24244,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.15,
-        "net": -1853,
+        "net": -1851,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 5,
-      "haul": 0.008,
-      "sd": 2.24,
+      "haul": 0.007,
+      "sd": 2.17,
       "xpts5": 9.0,
       "fdr3": 3.7,
       "form_rising": false,
@@ -24354,13 +24354,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -1008,
+        "net": -1019,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.0,
-      "sd": 1.95,
+      "haul": 0.003,
+      "sd": 2.08,
       "xpts5": 4.8,
       "fdr3": 3.0,
       "form_rising": false,
@@ -24464,13 +24464,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -427,
+        "net": -433,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.001,
-      "sd": 1.6,
+      "sd": 1.56,
       "xpts5": 3.7,
       "fdr3": 3.0,
       "form_rising": false,
@@ -24574,13 +24574,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.3,
-        "net": 25671,
+        "net": 25720,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 8,
-      "haul": 0.075,
-      "sd": 3.57,
+      "haul": 0.073,
+      "sd": 3.38,
       "xpts5": 19.9,
       "fdr3": 3.0,
       "form_rising": true,
@@ -24684,13 +24684,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.19,
-        "net": 2281,
+        "net": 2251,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 5,
-      "haul": 0.003,
-      "sd": 2.09,
+      "haul": 0.004,
+      "sd": 2.03,
       "xpts5": 7.3,
       "fdr3": 3.0,
       "form_rising": true,
@@ -24793,14 +24793,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.33,
-        "net": 7356,
+        "score": 0.34,
+        "net": 7394,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 7,
-      "haul": 0.048,
-      "sd": 2.92,
+      "haul": 0.04,
+      "sd": 2.81,
       "xpts5": 20.3,
       "fdr3": 3.0,
       "form_rising": true,
@@ -24904,13 +24904,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 127321,
+        "net": 128037,
         "moved": 1
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.036,
-      "sd": 2.67,
+      "haul": 0.031,
+      "sd": 2.65,
       "xpts5": 23.3,
       "fdr3": 3.0,
       "form_rising": true,
@@ -25014,13 +25014,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.73,
-        "net": 8748,
+        "net": 8812,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 7,
       "haul": 0.033,
-      "sd": 2.77,
+      "sd": 2.79,
       "xpts5": 18.4,
       "fdr3": 3.0,
       "form_rising": false,
@@ -25124,7 +25124,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -69,
+        "net": -72,
         "moved": 0
       },
       "floor": 0,
@@ -25234,13 +25234,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 25,
+        "net": 24,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 2,
+      "ceiling": 1,
       "haul": 0.0,
-      "sd": 1.2,
+      "sd": 1.08,
       "xpts5": 2.6,
       "fdr3": 3.0,
       "form_rising": false,
@@ -25344,13 +25344,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -96119,
+        "net": -96749,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.001,
-      "sd": 1.81,
+      "haul": 0.002,
+      "sd": 1.79,
       "xpts5": 4.6,
       "fdr3": 2.7,
       "form_rising": false,
@@ -25454,13 +25454,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": 298,
+        "net": 299,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.001,
-      "sd": 1.55,
+      "sd": 1.53,
       "xpts5": 4.3,
       "fdr3": 2.7,
       "form_rising": true,
@@ -25569,8 +25569,8 @@
       },
       "floor": 1,
       "ceiling": 6,
-      "haul": 0.007,
-      "sd": 2.37,
+      "haul": 0.018,
+      "sd": 2.55,
       "xpts5": 15.3,
       "fdr3": 2.7,
       "form_rising": true,
@@ -25674,13 +25674,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": 366,
+        "net": 371,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 1.01,
+      "sd": 0.91,
       "xpts5": 1.3,
       "fdr3": 2.7,
       "form_rising": true,
@@ -25784,7 +25784,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -6,
+        "net": -5,
         "moved": 0
       },
       "floor": 0,
@@ -26004,13 +26004,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 70849,
+        "net": 71889,
         "moved": 1
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.028,
-      "sd": 2.68,
+      "haul": 0.033,
+      "sd": 2.69,
       "xpts5": 21.1,
       "fdr3": 2.7,
       "form_rising": true,
@@ -26229,8 +26229,8 @@
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.001,
-      "sd": 1.32,
+      "haul": 0.0,
+      "sd": 1.27,
       "xpts5": 2.3,
       "fdr3": 2.7,
       "form_rising": false,
@@ -26334,7 +26334,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -83073,
+        "net": -83598,
         "moved": 0
       },
       "floor": 0,
@@ -26444,7 +26444,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 52,
+        "net": 53,
         "moved": 0
       },
       "floor": 0,
@@ -26554,7 +26554,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": 199,
+        "net": 202,
         "moved": 0
       },
       "floor": 0,
@@ -26664,13 +26664,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.26,
-        "net": -12940,
+        "net": -13020,
         "moved": -1
       },
       "floor": 0,
       "ceiling": 5,
-      "haul": 0.015,
-      "sd": 2.43,
+      "haul": 0.016,
+      "sd": 2.42,
       "xpts5": 9.6,
       "fdr3": 3.0,
       "form_rising": false,
@@ -26773,14 +26773,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.34,
-        "net": -26395,
+        "score": 0.35,
+        "net": -26715,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.036,
-      "sd": 2.83,
+      "haul": 0.032,
+      "sd": 2.79,
       "xpts5": 17.1,
       "fdr3": 3.0,
       "form_rising": false,
@@ -26883,14 +26883,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.16,
-        "net": -1962,
+        "score": 0.17,
+        "net": -1991,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 5,
-      "haul": 0.007,
-      "sd": 2.19,
+      "haul": 0.011,
+      "sd": 2.17,
       "xpts5": 10.1,
       "fdr3": 3.0,
       "form_rising": false,
@@ -26994,13 +26994,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.14,
-        "net": -1651,
+        "net": -1672,
         "moved": -1
       },
       "floor": 1,
-      "ceiling": 6,
-      "haul": 0.024,
-      "sd": 2.58,
+      "ceiling": 7,
+      "haul": 0.037,
+      "sd": 2.97,
       "xpts5": 16.3,
       "fdr3": 3.0,
       "form_rising": true,
@@ -27104,13 +27104,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -913,
+        "net": -1160,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.033,
-      "sd": 2.94,
+      "haul": 0.037,
+      "sd": 3.03,
       "xpts5": 16.1,
       "fdr3": 3.0,
       "form_rising": true,
@@ -27214,7 +27214,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -234,
+        "net": -239,
         "moved": 0
       },
       "floor": 0,
@@ -27324,13 +27324,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -712,
+        "net": -726,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 6,
       "haul": 0.007,
-      "sd": 2.26,
+      "sd": 2.21,
       "xpts5": 13.0,
       "fdr3": 3.0,
       "form_rising": false,
@@ -27434,13 +27434,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -13,
+        "net": -14,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
-      "haul": 0.001,
-      "sd": 0.79,
+      "haul": 0.0,
+      "sd": 0.7,
       "xpts5": 1.3,
       "fdr3": 3.0,
       "form_rising": false,
@@ -27550,7 +27550,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.06,
+      "sd": 0.0,
       "xpts5": 0.0,
       "fdr3": 3.0,
       "form_rising": false,
@@ -27654,13 +27654,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -174,
+        "net": -170,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.06,
+      "sd": 0.08,
       "xpts5": 0.0,
       "fdr3": 3.0,
       "form_rising": false,
@@ -27764,13 +27764,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.05,
-        "net": -594,
+        "net": -596,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.0,
-      "sd": 1.4,
+      "haul": 0.002,
+      "sd": 1.42,
       "xpts5": 2.0,
       "fdr3": 2.7,
       "form_rising": false,
@@ -27874,13 +27874,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -473,
+        "net": -466,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.039,
-      "sd": 2.91,
+      "haul": 0.041,
+      "sd": 2.93,
       "xpts5": 12.8,
       "fdr3": 2.7,
       "form_rising": false,
@@ -27984,13 +27984,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -2178,
+        "net": -2199,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 8,
-      "haul": 0.052,
-      "sd": 3.19,
+      "haul": 0.058,
+      "sd": 3.25,
       "xpts5": 12.6,
       "fdr3": 2.7,
       "form_rising": true,
@@ -28094,13 +28094,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.13,
-        "net": -1502,
+        "net": -1511,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.003,
-      "sd": 1.87,
+      "haul": 0.0,
+      "sd": 1.83,
       "xpts5": 3.9,
       "fdr3": 2.7,
       "form_rising": false,
@@ -28204,7 +28204,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -912,
+        "net": -918,
         "moved": 0
       },
       "floor": 0,
@@ -28314,13 +28314,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -234,
+        "net": -236,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.002,
-      "sd": 1.55,
+      "sd": 1.53,
       "xpts5": 2.4,
       "fdr3": 2.7,
       "form_rising": false,
@@ -28424,13 +28424,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -204,
+        "net": -202,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.001,
-      "sd": 1.6,
+      "ceiling": 2,
+      "haul": 0.002,
+      "sd": 1.52,
       "xpts5": 3.3,
       "fdr3": 2.7,
       "form_rising": false,
@@ -28534,13 +28534,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.09,
-        "net": -1590,
+        "net": -1595,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.017,
-      "sd": 2.52,
+      "haul": 0.018,
+      "sd": 2.67,
       "xpts5": 8.3,
       "fdr3": 2.7,
       "form_rising": false,
@@ -28644,7 +28644,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -173,
+        "net": -171,
         "moved": 0
       },
       "floor": 0,
@@ -28973,14 +28973,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.51,
-        "net": -7671,
+        "score": 0.52,
+        "net": -7809,
         "moved": 0
       },
-      "floor": 1,
+      "floor": 2,
       "ceiling": 8,
-      "haul": 0.037,
-      "sd": 2.85,
+      "haul": 0.049,
+      "sd": 3.05,
       "xpts5": 17.8,
       "fdr3": 3.3,
       "form_rising": false,
@@ -29084,13 +29084,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -263,
+        "net": -265,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.0,
-      "sd": 1.64,
+      "haul": 0.002,
+      "sd": 1.57,
       "xpts5": 3.1,
       "fdr3": 3.3,
       "form_rising": false,
@@ -29194,13 +29194,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.26,
-        "net": -3074,
+        "net": -3082,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.007,
-      "sd": 2.46,
+      "haul": 0.005,
+      "sd": 2.37,
       "xpts5": 9.6,
       "fdr3": 3.3,
       "form_rising": true,
@@ -29303,14 +29303,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.5,
-        "net": -6047,
+        "score": 0.51,
+        "net": -6116,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.006,
-      "sd": 2.28,
+      "haul": 0.007,
+      "sd": 2.12,
       "xpts5": 5.9,
       "fdr3": 3.3,
       "form_rising": true,
@@ -29414,13 +29414,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.28,
-        "net": 34296,
+        "net": 34213,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.058,
-      "sd": 3.11,
+      "haul": 0.081,
+      "sd": 3.35,
       "xpts5": 20.1,
       "fdr3": 3.3,
       "form_rising": true,
@@ -29524,7 +29524,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -359,
+        "net": -361,
         "moved": 0
       },
       "floor": 0,
@@ -29634,13 +29634,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.39,
-        "net": -4686,
+        "net": -4720,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 5,
-      "haul": 0.003,
-      "sd": 2.17,
+      "haul": 0.005,
+      "sd": 2.13,
       "xpts5": 7.1,
       "fdr3": 3.3,
       "form_rising": false,
@@ -29744,7 +29744,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -13,
+        "net": -14,
         "moved": 0
       },
       "floor": 0,
@@ -29854,13 +29854,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.22,
-        "net": -5646,
+        "net": -5706,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.036,
-      "sd": 2.82,
+      "haul": 0.032,
+      "sd": 2.85,
       "xpts5": 15.1,
       "fdr3": 2.7,
       "form_rising": false,
@@ -29964,13 +29964,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.5,
-        "net": -14356,
+        "net": -14458,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 7,
-      "haul": 0.034,
-      "sd": 2.79,
+      "ceiling": 6,
+      "haul": 0.039,
+      "sd": 2.74,
       "xpts5": 16.3,
       "fdr3": 2.7,
       "form_rising": false,
@@ -30074,13 +30074,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 46,
+        "net": 43,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.013,
-      "sd": 2.49,
+      "haul": 0.012,
+      "sd": 2.48,
       "xpts5": 10.5,
       "fdr3": 2.7,
       "form_rising": true,
@@ -30183,14 +30183,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.55,
-        "net": -6654,
+        "score": 0.56,
+        "net": -6687,
         "moved": 0
       },
-      "floor": 1,
+      "floor": 2,
       "ceiling": 8,
-      "haul": 0.055,
-      "sd": 3.17,
+      "haul": 0.049,
+      "sd": 2.93,
       "xpts5": 18.3,
       "fdr3": 2.7,
       "form_rising": false,
@@ -30294,13 +30294,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.18,
-        "net": -2145,
+        "net": -2169,
         "moved": -1
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.002,
-      "sd": 1.84,
+      "haul": 0.003,
+      "sd": 1.96,
       "xpts5": 5.3,
       "fdr3": 2.7,
       "form_rising": false,
@@ -30404,13 +30404,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -343,
+        "net": -354,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 6,
-      "haul": 0.026,
-      "sd": 2.61,
+      "haul": 0.034,
+      "sd": 2.76,
       "xpts5": 14.4,
       "fdr3": 2.7,
       "form_rising": false,
@@ -30624,7 +30624,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -243,
+        "net": -246,
         "moved": 0
       },
       "floor": 0,
@@ -30740,7 +30740,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.67,
+      "sd": 0.84,
       "xpts5": 1.2,
       "fdr3": 2.7,
       "form_rising": true,
@@ -30844,13 +30844,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -206,
+        "net": -211,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.019,
-      "sd": 2.65,
+      "haul": 0.017,
+      "sd": 2.64,
       "xpts5": 9.9,
       "fdr3": 2.7,
       "form_rising": false,
@@ -30953,14 +30953,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.55,
-        "net": -75203,
+        "score": 0.56,
+        "net": -75906,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 9,
-      "haul": 0.083,
-      "sd": 3.4,
+      "haul": 0.092,
+      "sd": 3.5,
       "xpts5": 19.4,
       "fdr3": 4.0,
       "form_rising": false,
@@ -31064,7 +31064,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -176,
+        "net": -177,
         "moved": 0
       },
       "floor": 0,
@@ -31174,13 +31174,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.24,
-        "net": -4325,
+        "net": -4357,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.002,
-      "sd": 2.06,
+      "haul": 0.001,
+      "sd": 1.98,
       "xpts5": 4.5,
       "fdr3": 4.0,
       "form_rising": false,
@@ -31284,13 +31284,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.19,
-        "net": -6763,
+        "net": -6822,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.038,
-      "sd": 3.17,
+      "haul": 0.042,
+      "sd": 3.09,
       "xpts5": 10.9,
       "fdr3": 4.0,
       "form_rising": true,
@@ -31394,13 +31394,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": 1258,
+        "net": 1271,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.04,
-      "sd": 2.97,
+      "haul": 0.041,
+      "sd": 3.0,
       "xpts5": 14.2,
       "fdr3": 4.0,
       "form_rising": false,
@@ -31504,13 +31504,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.12,
-        "net": -2958,
+        "net": -2984,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.034,
-      "sd": 2.92,
+      "haul": 0.037,
+      "sd": 2.9,
       "xpts5": 14.1,
       "fdr3": 4.0,
       "form_rising": false,
@@ -31614,13 +31614,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -203,
+        "net": -205,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 4,
-      "haul": 0.001,
-      "sd": 1.81,
+      "ceiling": 5,
+      "haul": 0.0,
+      "sd": 1.96,
       "xpts5": 4.5,
       "fdr3": 4.0,
       "form_rising": false,
@@ -31724,13 +31724,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.08,
-        "net": -935,
+        "net": -905,
         "moved": -1
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.61,
+      "sd": 0.57,
       "xpts5": 0.5,
       "fdr3": 4.0,
       "form_rising": false,
@@ -31834,7 +31834,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -35,
+        "net": -36,
         "moved": 0
       },
       "floor": 0,
@@ -31944,7 +31944,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 73,
+        "net": 76,
         "moved": 0
       },
       "floor": 0,
@@ -32054,13 +32054,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.12,
-        "net": 1407,
+        "net": 1434,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.013,
-      "sd": 2.59,
+      "haul": 0.012,
+      "sd": 2.55,
       "xpts5": 9.7,
       "fdr3": 3.0,
       "form_rising": true,
@@ -32164,7 +32164,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.1,
-        "net": -1220,
+        "net": -1227,
         "moved": 0
       },
       "floor": 0,
@@ -32274,13 +32274,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.21,
-        "net": 2474,
+        "net": 2543,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.029,
-      "sd": 2.65,
+      "haul": 0.031,
+      "sd": 2.67,
       "xpts5": 17.9,
       "fdr3": 3.0,
       "form_rising": true,
@@ -32296,7 +32296,7 @@
       "price": 4.1,
       "xpts": 2.9,
       "xpts_h": 9.2,
-      "own": "2.7",
+      "own": "2.8",
       "owned": false,
       "next": {
         "opp": "EVE",
@@ -32384,13 +32384,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 45484,
+        "net": 46241,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 8,
-      "haul": 0.046,
-      "sd": 3.17,
+      "ceiling": 7,
+      "haul": 0.037,
+      "sd": 2.9,
       "xpts5": 14.9,
       "fdr3": 3.0,
       "form_rising": true,
@@ -32494,13 +32494,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -269,
+        "net": -270,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 0,
+      "ceiling": 1,
       "haul": 0.0,
-      "sd": 0.93,
+      "sd": 1.03,
       "xpts5": 1.6,
       "fdr3": 3.0,
       "form_rising": false,
@@ -32604,13 +32604,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -150,
+        "net": -155,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 6,
-      "haul": 0.006,
-      "sd": 2.27,
+      "haul": 0.008,
+      "sd": 2.21,
       "xpts5": 14.2,
       "fdr3": 3.0,
       "form_rising": false,
@@ -32713,14 +32713,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.19,
-        "net": 4021,
+        "score": 0.2,
+        "net": 4049,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 7,
-      "haul": 0.026,
-      "sd": 2.76,
+      "ceiling": 6,
+      "haul": 0.027,
+      "sd": 2.78,
       "xpts5": 11.9,
       "fdr3": 3.0,
       "form_rising": true,
@@ -32824,13 +32824,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -88,
+        "net": -87,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 6,
-      "haul": 0.006,
-      "sd": 2.23,
+      "ceiling": 5,
+      "haul": 0.008,
+      "sd": 2.18,
       "xpts5": 8.6,
       "fdr3": 3.0,
       "form_rising": true,
@@ -32934,13 +32934,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -4,
+        "net": -5,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.8,
+      "sd": 0.82,
       "xpts5": 0.9,
       "fdr3": 3.0,
       "form_rising": false,
@@ -33044,7 +33044,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 148,
+        "net": 151,
         "moved": 0
       },
       "floor": 0,
@@ -33154,13 +33154,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.05,
-        "net": -618,
+        "net": -623,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.002,
-      "sd": 1.45,
+      "haul": 0.003,
+      "sd": 1.48,
       "xpts5": 5.6,
       "fdr3": 2.0,
       "form_rising": false,
@@ -33264,7 +33264,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.16,
-        "net": -5017,
+        "net": -5051,
         "moved": 0
       },
       "floor": 0,
@@ -33373,14 +33373,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.22,
-        "net": -17776,
+        "score": 0.23,
+        "net": -17898,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.042,
-      "sd": 2.75,
+      "haul": 0.052,
+      "sd": 2.85,
       "xpts5": 17.6,
       "fdr3": 2.0,
       "form_rising": true,
@@ -33484,13 +33484,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.57,
-        "net": -6816,
+        "net": -6873,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.025,
-      "sd": 2.56,
+      "haul": 0.017,
+      "sd": 2.25,
       "xpts5": 9.0,
       "fdr3": 2.0,
       "form_rising": false,
@@ -33594,13 +33594,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 0.61,
-        "net": 83772,
+        "net": 84420,
         "moved": 1
       },
       "floor": 2,
-      "ceiling": 11,
-      "haul": 0.153,
-      "sd": 3.96,
+      "ceiling": 10,
+      "haul": 0.14,
+      "sd": 3.85,
       "xpts5": 23.9,
       "fdr3": 2.0,
       "form_rising": true,
@@ -33703,14 +33703,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.61,
-        "net": -7365,
+        "score": 0.62,
+        "net": -7425,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 8,
-      "haul": 0.049,
-      "sd": 3.19,
+      "haul": 0.039,
+      "sd": 3.06,
       "xpts5": 14.1,
       "fdr3": 2.0,
       "form_rising": false,
@@ -33814,13 +33814,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -398,
+        "net": -400,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.012,
-      "sd": 2.01,
+      "haul": 0.01,
+      "sd": 1.89,
       "xpts5": 6.8,
       "fdr3": 2.0,
       "form_rising": false,
@@ -33924,13 +33924,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -221,
+        "net": -219,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
-      "haul": 0.0,
-      "sd": 0.71,
+      "haul": 0.001,
+      "sd": 0.91,
       "xpts5": 1.8,
       "fdr3": 2.0,
       "form_rising": true,
@@ -34040,7 +34040,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.5,
+      "sd": 0.59,
       "xpts5": 1.0,
       "fdr3": 2.0,
       "form_rising": false,
@@ -34144,13 +34144,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.29,
-        "net": -3546,
+        "net": -3570,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 7,
-      "haul": 0.028,
-      "sd": 2.7,
+      "haul": 0.031,
+      "sd": 2.74,
       "xpts5": 13.2,
       "fdr3": 2.0,
       "form_rising": true,
@@ -34253,14 +34253,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.65,
-        "net": 16224,
+        "score": 0.66,
+        "net": 16386,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.023,
-      "sd": 2.45,
+      "haul": 0.018,
+      "sd": 2.48,
       "xpts5": 11.2,
       "fdr3": 2.0,
       "form_rising": true,
@@ -34364,13 +34364,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -50,
+        "net": -49,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.26,
+      "sd": 0.25,
       "xpts5": 0.0,
       "fdr3": 3.3,
       "form_rising": false,
@@ -34473,14 +34473,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.21,
-        "net": -2564,
+        "score": 0.22,
+        "net": -2584,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 7,
-      "haul": 0.03,
-      "sd": 2.79,
+      "ceiling": 6,
+      "haul": 0.025,
+      "sd": 2.69,
       "xpts5": 13.5,
       "fdr3": 3.3,
       "form_rising": false,
@@ -34584,13 +34584,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -24418,
+        "net": -24573,
         "moved": -1
       },
-      "floor": 1,
+      "floor": 2,
       "ceiling": 9,
-      "haul": 0.087,
-      "sd": 3.45,
+      "haul": 0.068,
+      "sd": 3.27,
       "xpts5": 20.1,
       "fdr3": 3.3,
       "form_rising": true,
@@ -34694,13 +34694,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -312,
+        "net": -314,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.003,
-      "sd": 1.5,
+      "ceiling": 2,
+      "haul": 0.002,
+      "sd": 1.41,
       "xpts5": 5.5,
       "fdr3": 3.3,
       "form_rising": false,
@@ -34804,13 +34804,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.09,
-        "net": -1036,
+        "net": -1038,
         "moved": -1
       },
       "floor": 2,
       "ceiling": 4,
-      "haul": 0.008,
-      "sd": 1.58,
+      "haul": 0.012,
+      "sd": 1.62,
       "xpts5": 15.0,
       "fdr3": 3.3,
       "form_rising": true,
@@ -35024,7 +35024,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -749,
+        "net": -745,
         "moved": 0
       },
       "floor": 0,
@@ -35134,13 +35134,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.11,
-        "net": 1329,
+        "net": 1347,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.0,
-      "sd": 1.08,
+      "sd": 1.04,
       "xpts5": 3.5,
       "fdr3": 3.3,
       "form_rising": false,
@@ -35244,13 +35244,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 191400,
+        "net": 193176,
         "moved": 1
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.018,
-      "sd": 2.33,
+      "ceiling": 4,
+      "haul": 0.014,
+      "sd": 2.3,
       "xpts5": 10.6,
       "fdr3": 3.3,
       "form_rising": true,
@@ -35353,14 +35353,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.92,
-        "net": 55245,
+        "score": 0.94,
+        "net": 56181,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 8,
-      "haul": 0.046,
-      "sd": 3.08,
+      "ceiling": 7,
+      "haul": 0.048,
+      "sd": 2.96,
       "xpts5": 16.8,
       "fdr3": 3.3,
       "form_rising": true,
@@ -35464,7 +35464,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.21,
-        "net": -2533,
+        "net": -2559,
         "moved": 0
       },
       "floor": 0,
@@ -35574,7 +35574,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -381,
+        "net": -384,
         "moved": 0
       },
       "floor": 0,
@@ -35684,7 +35684,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -716,
+        "net": -720,
         "moved": 0
       },
       "floor": 0,
@@ -35794,13 +35794,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -992,
+        "net": -1000,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 1,
-      "haul": 0.001,
-      "sd": 1.24,
+      "haul": 0.004,
+      "sd": 1.25,
       "xpts5": 4.0,
       "fdr3": 3.3,
       "form_rising": false,
@@ -35904,13 +35904,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -19133,
+        "net": -19285,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.049,
-      "sd": 2.72,
+      "haul": 0.045,
+      "sd": 2.64,
       "xpts5": 19.2,
       "fdr3": 2.7,
       "form_rising": false,
@@ -36014,13 +36014,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -395320,
+        "net": -399570,
         "moved": -1
       },
       "floor": 2,
       "ceiling": 9,
       "haul": 0.064,
-      "sd": 3.1,
+      "sd": 3.12,
       "xpts5": 22.5,
       "fdr3": 2.7,
       "form_rising": false,
@@ -36123,14 +36123,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.63,
-        "net": -8743,
+        "score": 0.64,
+        "net": -8783,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.019,
-      "sd": 2.35,
+      "haul": 0.018,
+      "sd": 2.28,
       "xpts5": 12.1,
       "fdr3": 2.7,
       "form_rising": false,
@@ -36232,15 +36232,15 @@
         "europe": false
       },
       "price_pred": {
-        "dir": "stable",
+        "dir": "fall",
         "score": 1.0,
-        "net": -11966,
+        "net": -12160,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 6,
-      "haul": 0.025,
-      "sd": 2.47,
+      "ceiling": 5,
+      "haul": 0.021,
+      "sd": 2.39,
       "xpts5": 15.4,
       "fdr3": 2.7,
       "form_rising": true,
@@ -36344,13 +36344,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -270,
+        "net": -271,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.0,
-      "sd": 1.15,
+      "haul": 0.002,
+      "sd": 1.24,
       "xpts5": 4.0,
       "fdr3": 2.7,
       "form_rising": false,
@@ -36454,13 +36454,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -49,
+        "net": -50,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 1.14,
+      "sd": 1.13,
       "xpts5": 2.3,
       "fdr3": 2.7,
       "form_rising": true,
@@ -36564,13 +36564,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -13,
+        "net": -8,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 4,
       "haul": 0.003,
-      "sd": 1.46,
+      "sd": 1.31,
       "xpts5": 14.6,
       "fdr3": 2.7,
       "form_rising": true,
@@ -36680,7 +36680,7 @@
       "floor": 0,
       "ceiling": 1,
       "haul": 0.001,
-      "sd": 0.89,
+      "sd": 0.83,
       "xpts5": 2.5,
       "fdr3": 2.7,
       "form_rising": false,
@@ -36784,13 +36784,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -290,
+        "net": -291,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.009,
-      "sd": 2.07,
+      "haul": 0.013,
+      "sd": 2.08,
       "xpts5": 9.9,
       "fdr3": 2.7,
       "form_rising": false,
@@ -36894,7 +36894,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -8,
+        "net": -9,
         "moved": 0
       },
       "floor": 0,
@@ -37004,13 +37004,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -12,
+        "net": -13,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.002,
-      "sd": 1.12,
+      "haul": 0.0,
+      "sd": 0.89,
       "xpts5": 3.8,
       "fdr3": 2.7,
       "form_rising": true,
@@ -37113,14 +37113,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.93,
-        "net": -11176,
+        "score": 0.94,
+        "net": -11237,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 1,
       "haul": 0.003,
-      "sd": 1.25,
+      "sd": 1.08,
       "xpts5": 5.1,
       "fdr3": 2.7,
       "form_rising": false,
@@ -37224,13 +37224,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 49172,
+        "net": 49495,
         "moved": 1
       },
       "floor": 2,
       "ceiling": 10,
-      "haul": 0.105,
-      "sd": 3.57,
+      "haul": 0.104,
+      "sd": 3.54,
       "xpts5": 21.6,
       "fdr3": 2.0,
       "form_rising": true,
@@ -37334,13 +37334,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -53189,
+        "net": -53523,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 9,
-      "haul": 0.071,
-      "sd": 3.65,
+      "haul": 0.066,
+      "sd": 3.59,
       "xpts5": 16.5,
       "fdr3": 2.0,
       "form_rising": false,
@@ -37444,13 +37444,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 188682,
+        "net": 190910,
         "moved": 1
       },
       "floor": 1,
       "ceiling": 9,
-      "haul": 0.076,
-      "sd": 3.29,
+      "haul": 0.087,
+      "sd": 3.51,
       "xpts5": 17.4,
       "fdr3": 2.0,
       "form_rising": false,
@@ -37558,9 +37558,9 @@
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 6,
-      "haul": 0.027,
-      "sd": 2.57,
+      "ceiling": 7,
+      "haul": 0.028,
+      "sd": 2.66,
       "xpts5": 13.1,
       "fdr3": 2.0,
       "form_rising": false,
@@ -37668,9 +37668,9 @@
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
+      "ceiling": 2,
       "haul": 0.003,
-      "sd": 1.65,
+      "sd": 1.59,
       "xpts5": 5.8,
       "fdr3": 2.0,
       "form_rising": false,
@@ -37774,13 +37774,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.27,
-        "net": -3252,
+        "net": -3270,
         "moved": 0
       },
       "floor": 2,
-      "ceiling": 6,
-      "haul": 0.033,
-      "sd": 2.31,
+      "ceiling": 5,
+      "haul": 0.026,
+      "sd": 2.13,
       "xpts5": 15.4,
       "fdr3": 2.0,
       "form_rising": true,
@@ -37999,8 +37999,8 @@
       },
       "floor": 0,
       "ceiling": 0,
-      "haul": 0.001,
-      "sd": 0.68,
+      "haul": 0.0,
+      "sd": 0.55,
       "xpts5": 3.6,
       "fdr3": 2.0,
       "form_rising": false,
@@ -38104,13 +38104,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -197,
+        "net": -201,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 4,
-      "haul": 0.006,
-      "sd": 1.88,
+      "ceiling": 3,
+      "haul": 0.003,
+      "sd": 1.64,
       "xpts5": 6.9,
       "fdr3": 2.0,
       "form_rising": true,
@@ -38214,7 +38214,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 22,
+        "net": 23,
         "moved": 0
       },
       "floor": 0,
@@ -38323,14 +38323,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.71,
-        "net": 8543,
+        "score": 0.72,
+        "net": 8646,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 9,
-      "haul": 0.081,
-      "sd": 3.63,
+      "haul": 0.075,
+      "sd": 3.48,
       "xpts5": 17.8,
       "fdr3": 2.0,
       "form_rising": true,
@@ -38434,13 +38434,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.28,
-        "net": -8741,
+        "net": -8812,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 4,
-      "haul": 0.023,
-      "sd": 2.2,
+      "haul": 0.037,
+      "sd": 2.33,
       "xpts5": 15.8,
       "fdr3": 2.0,
       "form_rising": true,
@@ -38654,7 +38654,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -26,
+        "net": -25,
         "moved": 0
       },
       "floor": 0,
@@ -38764,13 +38764,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": 366,
+        "net": 369,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.002,
-      "sd": 0.89,
+      "sd": 0.91,
       "xpts5": 3.0,
       "fdr3": 2.3,
       "form_rising": true,
@@ -38874,13 +38874,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.05,
-        "net": -572,
+        "net": -556,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.019,
-      "sd": 2.41,
+      "ceiling": 2,
+      "haul": 0.017,
+      "sd": 2.43,
       "xpts5": 11.7,
       "fdr3": 2.3,
       "form_rising": true,
@@ -38984,13 +38984,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.14,
-        "net": 47913,
+        "net": 48384,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 10,
-      "haul": 0.116,
-      "sd": 3.79,
+      "haul": 0.132,
+      "sd": 3.86,
       "xpts5": 26.0,
       "fdr3": 2.3,
       "form_rising": true,
@@ -39100,7 +39100,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.34,
+      "sd": 0.42,
       "xpts5": 0.7,
       "fdr3": 2.3,
       "form_rising": false,
@@ -39204,13 +39204,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 135992,
+        "net": 137268,
         "moved": 1
       },
       "floor": 2,
       "ceiling": 10,
-      "haul": 0.102,
-      "sd": 3.2,
+      "haul": 0.104,
+      "sd": 3.25,
       "xpts5": 24.2,
       "fdr3": 2.3,
       "form_rising": true,
@@ -39314,13 +39314,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -18499,
+        "net": -18629,
         "moved": -1
       },
       "floor": 1,
       "ceiling": 8,
-      "haul": 0.048,
-      "sd": 2.94,
+      "haul": 0.041,
+      "sd": 2.84,
       "xpts5": 16.5,
       "fdr3": 2.3,
       "form_rising": false,
@@ -39650,7 +39650,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.64,
+      "sd": 0.54,
       "xpts5": 1.0,
       "fdr3": 2.3,
       "form_rising": true,
@@ -39753,8 +39753,8 @@
       },
       "price_pred": {
         "dir": "fall",
-        "score": 0.65,
-        "net": -7838,
+        "score": 0.66,
+        "net": -7878,
         "moved": -1
       },
       "floor": 0,
@@ -39864,13 +39864,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": 239,
+        "net": 240,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.01,
-      "sd": 1.86,
+      "haul": 0.007,
+      "sd": 1.79,
       "xpts5": 10.4,
       "fdr3": 2.3,
       "form_rising": false,
@@ -40084,7 +40084,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -10,
+        "net": -11,
         "moved": 0
       },
       "floor": 0,
@@ -40194,13 +40194,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.15,
-        "net": 42453,
+        "net": 43169,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 10,
-      "haul": 0.141,
-      "sd": 4.03,
+      "haul": 0.146,
+      "sd": 4.02,
       "xpts5": 23.9,
       "fdr3": 2.3,
       "form_rising": true,
@@ -40304,13 +40304,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.35,
-        "net": -4203,
+        "net": -4226,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.004,
-      "sd": 1.7,
+      "sd": 1.66,
       "xpts5": 7.2,
       "fdr3": 2.3,
       "form_rising": false,
@@ -40414,13 +40414,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.12,
-        "net": -13874,
+        "net": -14062,
         "moved": 0
       },
       "floor": 2,
-      "ceiling": 9,
-      "haul": 0.086,
-      "sd": 3.52,
+      "ceiling": 10,
+      "haul": 0.108,
+      "sd": 3.7,
       "xpts5": 21.9,
       "fdr3": 2.3,
       "form_rising": true,
@@ -40524,13 +40524,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 47732,
+        "net": 48279,
         "moved": 1
       },
-      "floor": 1,
+      "floor": 2,
       "ceiling": 9,
-      "haul": 0.078,
-      "sd": 3.46,
+      "haul": 0.072,
+      "sd": 3.35,
       "xpts5": 19.2,
       "fdr3": 2.3,
       "form_rising": true,
@@ -40634,13 +40634,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.12,
-        "net": -1431,
+        "net": -1433,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.008,
-      "sd": 1.97,
+      "ceiling": 2,
+      "haul": 0.006,
+      "sd": 1.73,
       "xpts5": 6.8,
       "fdr3": 2.3,
       "form_rising": false,
@@ -40853,14 +40853,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.39,
-        "net": 4730,
+        "score": 0.4,
+        "net": 4791,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 4,
-      "haul": 0.012,
-      "sd": 2.08,
+      "haul": 0.016,
+      "sd": 2.09,
       "xpts5": 11.8,
       "fdr3": 2.3,
       "form_rising": false,
@@ -40964,13 +40964,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -228,
+        "net": -230,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 4,
-      "haul": 0.032,
-      "sd": 2.4,
+      "haul": 0.031,
+      "sd": 2.39,
       "xpts5": 14.2,
       "fdr3": 2.3,
       "form_rising": false,
@@ -41074,12 +41074,12 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -21,
+        "net": -20,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 1,
-      "haul": 0.0,
+      "haul": 0.001,
       "sd": 0.82,
       "xpts5": 1.5,
       "fdr3": 2.3,
@@ -41189,7 +41189,7 @@
       },
       "floor": 0,
       "ceiling": 1,
-      "haul": 0.004,
+      "haul": 0.002,
       "sd": 1.17,
       "xpts5": 3.6,
       "fdr3": 2.3,
@@ -41294,13 +41294,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 11,
+        "net": 9,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.2,
+      "sd": 0.14,
       "xpts5": 0.0,
       "fdr3": 2.3,
       "form_rising": false,
@@ -41514,13 +41514,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -50621,
+        "net": -51461,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 8,
-      "haul": 0.052,
-      "sd": 3.17,
+      "ceiling": 9,
+      "haul": 0.072,
+      "sd": 3.36,
       "xpts5": 14.6,
       "fdr3": 3.3,
       "form_rising": false,
@@ -41624,13 +41624,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -239,
+        "net": -242,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 4,
-      "haul": 0.003,
-      "sd": 1.54,
+      "haul": 0.002,
+      "sd": 1.46,
       "xpts5": 9.5,
       "fdr3": 3.3,
       "form_rising": false,
@@ -41734,13 +41734,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": 293,
+        "net": 287,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.028,
-      "sd": 2.35,
+      "haul": 0.022,
+      "sd": 2.4,
       "xpts5": 9.7,
       "fdr3": 3.3,
       "form_rising": true,
@@ -41849,8 +41849,8 @@
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.003,
-      "sd": 1.4,
+      "haul": 0.004,
+      "sd": 1.48,
       "xpts5": 5.0,
       "fdr3": 3.3,
       "form_rising": false,
@@ -41954,7 +41954,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -18,
+        "net": -23,
         "moved": 0
       },
       "floor": 0,
@@ -42064,13 +42064,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 34,
+        "net": 32,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
       "haul": 0.011,
-      "sd": 2.08,
+      "sd": 2.03,
       "xpts5": 8.3,
       "fdr3": 3.3,
       "form_rising": true,
@@ -42173,8 +42173,8 @@
       },
       "price_pred": {
         "dir": "fall",
-        "score": 0.0,
-        "net": -58,
+        "score": 0.01,
+        "net": -62,
         "moved": -1
       },
       "floor": 0,
@@ -42284,12 +42284,12 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -89,
+        "net": -90,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.001,
+      "haul": 0.0,
       "sd": 0.96,
       "xpts5": 2.6,
       "fdr3": 3.3,
@@ -42399,8 +42399,8 @@
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.003,
-      "sd": 1.52,
+      "haul": 0.002,
+      "sd": 1.39,
       "xpts5": 6.6,
       "fdr3": 3.3,
       "form_rising": true,
@@ -42504,13 +42504,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 16,
+        "net": 13,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 2,
-      "haul": 0.002,
-      "sd": 1.31,
+      "ceiling": 3,
+      "haul": 0.001,
+      "sd": 1.43,
       "xpts5": 3.7,
       "fdr3": 3.3,
       "form_rising": true,
@@ -42614,13 +42614,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -102,
+        "net": -105,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.003,
-      "sd": 1.5,
+      "haul": 0.004,
+      "sd": 1.38,
       "xpts5": 4.8,
       "fdr3": 3.3,
       "form_rising": false,
@@ -42729,8 +42729,8 @@
       },
       "floor": 0,
       "ceiling": 1,
-      "haul": 0.001,
-      "sd": 0.92,
+      "haul": 0.0,
+      "sd": 0.89,
       "xpts5": 1.8,
       "fdr3": 3.7,
       "form_rising": false,
@@ -42834,7 +42834,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -488,
+        "net": -492,
         "moved": 0
       },
       "floor": 0,
@@ -42943,14 +42943,14 @@
       },
       "price_pred": {
         "dir": "fall",
-        "score": 0.09,
-        "net": -1135,
+        "score": 0.1,
+        "net": -1143,
         "moved": -1
       },
       "floor": 2,
-      "ceiling": 4,
-      "haul": 0.012,
-      "sd": 1.89,
+      "ceiling": 5,
+      "haul": 0.017,
+      "sd": 1.96,
       "xpts5": 14.1,
       "fdr3": 3.7,
       "form_rising": false,
@@ -43054,13 +43054,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.18,
-        "net": -2121,
+        "net": -2169,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 8,
-      "haul": 0.043,
-      "sd": 2.91,
+      "ceiling": 7,
+      "haul": 0.039,
+      "sd": 2.81,
       "xpts5": 14.9,
       "fdr3": 3.7,
       "form_rising": false,
@@ -43163,14 +43163,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.36,
-        "net": -11522,
+        "score": 0.37,
+        "net": -11615,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.78,
+      "sd": 0.73,
       "xpts5": 0.5,
       "fdr3": 3.7,
       "form_rising": false,
@@ -43274,13 +43274,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -70,
+        "net": -72,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.01,
-      "sd": 2.06,
+      "haul": 0.009,
+      "sd": 1.91,
       "xpts5": 7.4,
       "fdr3": 3.7,
       "form_rising": true,
@@ -43384,13 +43384,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.2,
-        "net": -2437,
+        "net": -2456,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 5,
-      "haul": 0.029,
-      "sd": 2.3,
+      "haul": 0.026,
+      "sd": 2.18,
       "xpts5": 14.6,
       "fdr3": 3.7,
       "form_rising": true,
@@ -43494,7 +43494,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -152,
+        "net": -154,
         "moved": 0
       },
       "floor": 0,
@@ -43604,7 +43604,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -103,
+        "net": -100,
         "moved": 0
       },
       "floor": 0,
@@ -43714,13 +43714,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -107,
+        "net": -110,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.005,
-      "sd": 1.58,
+      "ceiling": 4,
+      "haul": 0.007,
+      "sd": 1.8,
       "xpts5": 7.1,
       "fdr3": 3.7,
       "form_rising": false,
@@ -43824,13 +43824,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -11,
+        "net": -12,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.38,
+      "sd": 0.47,
       "xpts5": 1.1,
       "fdr3": 3.7,
       "form_rising": false,
@@ -44043,13 +44043,13 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.48,
-        "net": 5795,
+        "score": 0.49,
+        "net": 5821,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.005,
+      "haul": 0.006,
       "sd": 1.51,
       "xpts5": 4.8,
       "fdr3": 3.7,
@@ -44154,7 +44154,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -118,
+        "net": -119,
         "moved": 0
       },
       "floor": 0,
@@ -44264,13 +44264,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -107,
+        "net": -110,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.005,
-      "sd": 1.53,
+      "haul": 0.003,
+      "sd": 1.67,
       "xpts5": 5.9,
       "fdr3": 3.3,
       "form_rising": true,
@@ -44374,13 +44374,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.62,
-        "net": -28301,
+        "net": -28331,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 9,
-      "haul": 0.082,
-      "sd": 3.19,
+      "haul": 0.099,
+      "sd": 3.33,
       "xpts5": 18.9,
       "fdr3": 3.3,
       "form_rising": false,
@@ -44484,13 +44484,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.05,
-        "net": -586,
+        "net": -578,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.006,
-      "sd": 1.83,
+      "haul": 0.004,
+      "sd": 1.81,
       "xpts5": 7.4,
       "fdr3": 3.3,
       "form_rising": false,
@@ -44594,7 +44594,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.17,
-        "net": -2029,
+        "net": -2048,
         "moved": 0
       },
       "floor": 0,
@@ -44703,14 +44703,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.05,
-        "net": -543,
+        "score": 0.04,
+        "net": -537,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.015,
-      "sd": 2.15,
+      "haul": 0.004,
+      "sd": 1.84,
       "xpts5": 9.3,
       "fdr3": 3.3,
       "form_rising": true,
@@ -44819,8 +44819,8 @@
       },
       "floor": 0,
       "ceiling": 0,
-      "haul": 0.001,
-      "sd": 0.67,
+      "haul": 0.0,
+      "sd": 0.64,
       "xpts5": 1.3,
       "fdr3": 3.3,
       "form_rising": false,
@@ -44924,13 +44924,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -95,
+        "net": -75,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 5,
-      "haul": 0.024,
-      "sd": 2.33,
+      "ceiling": 6,
+      "haul": 0.033,
+      "sd": 2.48,
       "xpts5": 12.0,
       "fdr3": 3.3,
       "form_rising": true,
@@ -45034,13 +45034,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 152,
+        "net": 158,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.005,
-      "sd": 1.6,
+      "haul": 0.003,
+      "sd": 1.51,
       "xpts5": 5.5,
       "fdr3": 3.3,
       "form_rising": true,
@@ -45144,13 +45144,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 55,
+        "net": 58,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 4,
       "haul": 0.002,
-      "sd": 1.36,
+      "sd": 1.43,
       "xpts5": 10.3,
       "fdr3": 3.3,
       "form_rising": true,
@@ -45254,13 +45254,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -166,
+        "net": -168,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.005,
-      "sd": 1.62,
+      "haul": 0.001,
+      "sd": 1.6,
       "xpts5": 6.5,
       "fdr3": 3.3,
       "form_rising": false,
@@ -45364,7 +45364,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.0,
-        "net": -52,
+        "net": -54,
         "moved": -1
       },
       "floor": 0,
@@ -45474,13 +45474,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.38,
-        "net": -4597,
+        "net": -4614,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 7,
-      "haul": 0.027,
-      "sd": 2.33,
+      "haul": 0.03,
+      "sd": 2.34,
       "xpts5": 15.7,
       "fdr3": 3.7,
       "form_rising": true,
@@ -45584,13 +45584,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -166,
+        "net": -164,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.31,
+      "sd": 0.4,
       "xpts5": 0.5,
       "fdr3": 3.7,
       "form_rising": false,
@@ -45694,13 +45694,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -46,
+        "net": -47,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 1,
-      "haul": 0.0,
-      "sd": 0.9,
+      "ceiling": 2,
+      "haul": 0.001,
+      "sd": 1.04,
       "xpts5": 2.5,
       "fdr3": 3.7,
       "form_rising": true,
@@ -45804,7 +45804,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.12,
-        "net": -1443,
+        "net": -1449,
         "moved": 0
       },
       "floor": 0,
@@ -45914,13 +45914,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -465,
+        "net": -469,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 4,
-      "haul": 0.024,
-      "sd": 1.99,
+      "haul": 0.026,
+      "sd": 2.08,
       "xpts5": 14.3,
       "fdr3": 3.7,
       "form_rising": true,
@@ -46024,13 +46024,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 24,
+        "net": 28,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 1,
       "haul": 0.0,
-      "sd": 0.64,
+      "sd": 0.63,
       "xpts5": 1.2,
       "fdr3": 3.7,
       "form_rising": false,
@@ -46134,7 +46134,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -13525,
+        "net": -13610,
         "moved": 0
       },
       "floor": 0,
@@ -46354,13 +46354,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -156,
+        "net": -163,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.005,
-      "sd": 1.49,
+      "haul": 0.002,
+      "sd": 1.45,
       "xpts5": 5.6,
       "fdr3": 3.7,
       "form_rising": false,
@@ -46464,7 +46464,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.09,
-        "net": -1047,
+        "net": -1062,
         "moved": 0
       },
       "floor": 0,
@@ -46574,13 +46574,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -685,
+        "net": -694,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.29,
+      "sd": 0.31,
       "xpts5": 0.5,
       "fdr3": 3.7,
       "form_rising": true,
@@ -46684,13 +46684,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -11,
+        "net": -9,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.002,
-      "sd": 1.06,
+      "haul": 0.001,
+      "sd": 0.99,
       "xpts5": 2.9,
       "fdr3": 3.7,
       "form_rising": false,
@@ -46800,7 +46800,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.45,
+      "sd": 0.48,
       "xpts5": 0.5,
       "fdr3": 3.7,
       "form_rising": true,
@@ -46904,7 +46904,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 128,
+        "net": 129,
         "moved": 0
       },
       "floor": 0,
@@ -47014,7 +47014,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -165,
+        "net": -166,
         "moved": 0
       },
       "floor": 0,
@@ -47124,13 +47124,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -56623,
+        "net": -57080,
         "moved": -1
       },
       "floor": 2,
-      "ceiling": 9,
-      "haul": 0.063,
-      "sd": 3.09,
+      "ceiling": 8,
+      "haul": 0.065,
+      "sd": 3.1,
       "xpts5": 16.7,
       "fdr3": 3.3,
       "form_rising": false,
@@ -47234,7 +47234,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.05,
-        "net": -546,
+        "net": -542,
         "moved": -1
       },
       "floor": 0,
@@ -47344,13 +47344,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.16,
-        "net": 1898,
+        "net": 1911,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.007,
-      "sd": 1.58,
+      "ceiling": 4,
+      "haul": 0.0,
+      "sd": 1.46,
       "xpts5": 7.9,
       "fdr3": 3.3,
       "form_rising": true,
@@ -47453,14 +47453,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.28,
-        "net": -7030,
+        "score": 0.29,
+        "net": -7091,
         "moved": 0
       },
       "floor": 2,
-      "ceiling": 5,
-      "haul": 0.019,
-      "sd": 2.03,
+      "ceiling": 4,
+      "haul": 0.018,
+      "sd": 1.95,
       "xpts5": 14.6,
       "fdr3": 3.3,
       "form_rising": false,
@@ -47564,7 +47564,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -5,
+        "net": -6,
         "moved": 0
       },
       "floor": 0,
@@ -48008,9 +48008,9 @@
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 1,
-      "haul": 0.003,
-      "sd": 1.14,
+      "ceiling": 2,
+      "haul": 0.005,
+      "sd": 1.44,
       "xpts5": 3.4,
       "fdr3": 3.3,
       "form_rising": true,
@@ -48224,13 +48224,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -40,
+        "net": -42,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.51,
+      "sd": 0.46,
       "xpts5": 1.0,
       "fdr3": 3.3,
       "form_rising": true,
@@ -48334,7 +48334,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.02,
-        "net": -203,
+        "net": -204,
         "moved": -1
       },
       "floor": 0,
@@ -48444,13 +48444,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 31,
+        "net": 29,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.003,
-      "sd": 1.5,
+      "ceiling": 4,
+      "haul": 0.002,
+      "sd": 1.54,
       "xpts5": 6.4,
       "fdr3": 3.3,
       "form_rising": false,
@@ -48559,8 +48559,8 @@
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.003,
-      "sd": 1.59,
+      "haul": 0.004,
+      "sd": 1.49,
       "xpts5": 5.1,
       "fdr3": 3.3,
       "form_rising": false,
@@ -48664,13 +48664,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -247,
+        "net": -253,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 2,
-      "haul": 0.005,
-      "sd": 1.72,
+      "ceiling": 3,
+      "haul": 0.009,
+      "sd": 1.9,
       "xpts5": 7.8,
       "fdr3": 3.3,
       "form_rising": false,
@@ -48774,13 +48774,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -15,
+        "net": -16,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.37,
+      "sd": 0.35,
       "xpts5": 0.0,
       "fdr3": 3.3,
       "form_rising": false,
@@ -48884,12 +48884,12 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -71,
+        "net": -72,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.002,
+      "haul": 0.0,
       "sd": 1.52,
       "xpts5": 8.8,
       "fdr3": 3.7,
@@ -49000,7 +49000,7 @@
       "floor": 0,
       "ceiling": 2,
       "haul": 0.0,
-      "sd": 1.08,
+      "sd": 1.12,
       "xpts5": 2.0,
       "fdr3": 3.7,
       "form_rising": true,
@@ -49109,8 +49109,8 @@
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.001,
-      "sd": 1.02,
+      "haul": 0.0,
+      "sd": 0.97,
       "xpts5": 2.0,
       "fdr3": 3.7,
       "form_rising": true,
@@ -49214,7 +49214,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -5,
+        "net": -4,
         "moved": 0
       },
       "floor": 0,
@@ -49324,13 +49324,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -210,
+        "net": -212,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.005,
-      "sd": 1.67,
+      "haul": 0.003,
+      "sd": 1.59,
       "xpts5": 5.8,
       "fdr3": 3.7,
       "form_rising": false,
@@ -49434,13 +49434,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -110,
+        "net": -108,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 5,
-      "haul": 0.01,
-      "sd": 2.08,
+      "ceiling": 6,
+      "haul": 0.016,
+      "sd": 2.22,
       "xpts5": 11.6,
       "fdr3": 3.7,
       "form_rising": true,
@@ -49544,13 +49544,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -69,
+        "net": -70,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.001,
-      "sd": 1.21,
+      "sd": 1.23,
       "xpts5": 4.2,
       "fdr3": 3.7,
       "form_rising": false,
@@ -49654,13 +49654,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.15,
-        "net": 1784,
+        "net": 1793,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.59,
+      "sd": 0.52,
       "xpts5": 0.5,
       "fdr3": 3.7,
       "form_rising": false,
@@ -49764,13 +49764,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -9,
+        "net": -10,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.22,
+      "sd": 0.26,
       "xpts5": 0.3,
       "fdr3": 3.7,
       "form_rising": true,
@@ -49874,13 +49874,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -255,
+        "net": -253,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.013,
-      "sd": 1.99,
+      "haul": 0.011,
+      "sd": 1.9,
       "xpts5": 9.1,
       "fdr3": 3.7,
       "form_rising": true,
@@ -49984,13 +49984,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 123,
+        "net": 139,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.009,
-      "sd": 1.91,
+      "haul": 0.006,
+      "sd": 1.9,
       "xpts5": 9.1,
       "fdr3": 3.7,
       "form_rising": false,
@@ -50094,13 +50094,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.52,
-        "net": -6205,
+        "net": -6197,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.046,
-      "sd": 2.97,
+      "haul": 0.051,
+      "sd": 2.95,
       "xpts5": 17.7,
       "fdr3": 3.7,
       "form_rising": false,
@@ -50204,7 +50204,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.03,
-        "net": -332,
+        "net": -337,
         "moved": -1
       },
       "floor": 0,
@@ -50314,13 +50314,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -667,
+        "net": -664,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.002,
-      "sd": 1.46,
+      "haul": 0.008,
+      "sd": 1.8,
       "xpts5": 6.3,
       "fdr3": 3.0,
       "form_rising": true,
@@ -50424,13 +50424,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.26,
-        "net": -3096,
+        "net": -3140,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.004,
-      "sd": 1.56,
+      "haul": 0.005,
+      "sd": 1.62,
       "xpts5": 5.6,
       "fdr3": 3.0,
       "form_rising": false,
@@ -50534,13 +50534,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -19858,
+        "net": -19989,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.003,
-      "sd": 1.28,
+      "sd": 1.36,
       "xpts5": 4.9,
       "fdr3": 3.0,
       "form_rising": false,
@@ -50644,7 +50644,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -980,
+        "net": -991,
         "moved": 0
       },
       "floor": 0,
@@ -50753,8 +50753,8 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.93,
-        "net": -11128,
+        "score": 0.94,
+        "net": -11264,
         "moved": 0
       },
       "floor": 0,
@@ -50864,13 +50864,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -914,
+        "net": -940,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.007,
-      "sd": 1.75,
+      "haul": 0.005,
+      "sd": 1.61,
       "xpts5": 7.0,
       "fdr3": 3.0,
       "form_rising": false,
@@ -50974,13 +50974,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.05,
-        "net": 635,
+        "net": 647,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 2,
-      "haul": 0.003,
-      "sd": 1.14,
+      "ceiling": 1,
+      "haul": 0.001,
+      "sd": 1.13,
       "xpts5": 3.5,
       "fdr3": 3.0,
       "form_rising": true,
@@ -51090,7 +51090,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.39,
+      "sd": 0.29,
       "xpts5": 0.0,
       "fdr3": 3.0,
       "form_rising": true,
@@ -51194,13 +51194,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -271,
+        "net": -275,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 4,
-      "haul": 0.03,
-      "sd": 2.21,
+      "haul": 0.035,
+      "sd": 2.36,
       "xpts5": 15.7,
       "fdr3": 3.0,
       "form_rising": true,
@@ -51304,7 +51304,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -121,
+        "net": -120,
         "moved": 0
       },
       "floor": 0,
@@ -51420,7 +51420,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.22,
+      "sd": 0.2,
       "xpts5": 0.0,
       "fdr3": 3.0,
       "form_rising": true,
@@ -51524,13 +51524,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.2,
-        "net": 51819,
+        "net": 51993,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.065,
-      "sd": 3.01,
+      "haul": 0.052,
+      "sd": 2.82,
       "xpts5": 23.8,
       "fdr3": 2.7,
       "form_rising": true,
@@ -51634,13 +51634,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 83872,
+        "net": 84448,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 6,
-      "haul": 0.022,
-      "sd": 2.5,
+      "ceiling": 5,
+      "haul": 0.019,
+      "sd": 2.37,
       "xpts5": 14.3,
       "fdr3": 2.7,
       "form_rising": true,
@@ -51744,13 +51744,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.68,
-        "net": -76498,
+        "net": -77062,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.046,
-      "sd": 2.76,
+      "haul": 0.045,
+      "sd": 2.71,
       "xpts5": 19.7,
       "fdr3": 2.7,
       "form_rising": false,
@@ -51854,13 +51854,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.51,
-        "net": -6106,
+        "net": -6138,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.006,
-      "sd": 1.69,
+      "haul": 0.002,
+      "sd": 1.53,
       "xpts5": 8.0,
       "fdr3": 2.7,
       "form_rising": false,
@@ -51970,7 +51970,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.08,
+      "sd": 0.13,
       "xpts5": 0.0,
       "fdr3": 2.7,
       "form_rising": false,
@@ -52074,7 +52074,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -932,
+        "net": -935,
         "moved": 0
       },
       "floor": 0,
@@ -52184,13 +52184,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -76,
+        "net": -82,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 5,
-      "haul": 0.022,
-      "sd": 2.2,
+      "ceiling": 4,
+      "haul": 0.024,
+      "sd": 2.19,
       "xpts5": 16.3,
       "fdr3": 2.7,
       "form_rising": false,
@@ -52404,13 +52404,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.15,
-        "net": 1825,
+        "net": 1832,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.002,
-      "sd": 1.65,
+      "haul": 0.001,
+      "sd": 1.6,
       "xpts5": 6.9,
       "fdr3": 2.7,
       "form_rising": true,
@@ -52514,13 +52514,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.07,
-        "net": -788,
+        "net": -803,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.013,
-      "sd": 2.0,
+      "haul": 0.004,
+      "sd": 1.79,
       "xpts5": 10.2,
       "fdr3": 2.7,
       "form_rising": false,
@@ -52624,13 +52624,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -117,
+        "net": -116,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.18,
+      "sd": 0.12,
       "xpts5": 0.0,
       "fdr3": 2.7,
       "form_rising": true,
@@ -52734,13 +52734,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -101,
+        "net": -102,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 1,
-      "haul": 0.0,
-      "sd": 0.79,
+      "haul": 0.001,
+      "sd": 0.81,
       "xpts5": 3.1,
       "fdr3": 2.7,
       "form_rising": false,
@@ -52844,13 +52844,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.42,
-        "net": -6925,
+        "net": -6975,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.032,
-      "sd": 2.64,
+      "haul": 0.02,
+      "sd": 2.5,
       "xpts5": 15.9,
       "fdr3": 2.7,
       "form_rising": true,
@@ -52954,13 +52954,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -153,
+        "net": -304,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 8,
-      "haul": 0.032,
-      "sd": 2.92,
+      "ceiling": 7,
+      "haul": 0.048,
+      "sd": 2.84,
       "xpts5": 16.2,
       "fdr3": 3.0,
       "form_rising": true,
@@ -53064,13 +53064,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.52,
-        "net": -15249,
+        "net": -15401,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 9,
-      "haul": 0.07,
-      "sd": 3.11,
+      "haul": 0.073,
+      "sd": 3.22,
       "xpts5": 19.5,
       "fdr3": 3.0,
       "form_rising": true,
@@ -53173,14 +53173,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.38,
-        "net": -13746,
+        "score": 0.39,
+        "net": -13881,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.013,
-      "sd": 2.1,
+      "haul": 0.007,
+      "sd": 2.12,
       "xpts5": 10.0,
       "fdr3": 3.0,
       "form_rising": false,
@@ -53284,13 +53284,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.31,
-        "net": -3708,
+        "net": -3729,
         "moved": -1
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.018,
-      "sd": 2.41,
+      "haul": 0.028,
+      "sd": 2.54,
       "xpts5": 10.4,
       "fdr3": 3.0,
       "form_rising": false,
@@ -53394,13 +53394,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.65,
-        "net": -79913,
+        "net": -80484,
         "moved": -1
       },
       "floor": 0,
-      "ceiling": 6,
-      "haul": 0.028,
-      "sd": 2.64,
+      "ceiling": 5,
+      "haul": 0.022,
+      "sd": 2.5,
       "xpts5": 11.9,
       "fdr3": 3.0,
       "form_rising": true,
@@ -53504,13 +53504,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -23802,
+        "net": -24064,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 6,
-      "haul": 0.021,
-      "sd": 2.48,
+      "haul": 0.022,
+      "sd": 2.53,
       "xpts5": 12.7,
       "fdr3": 3.0,
       "form_rising": true,
@@ -53724,13 +53724,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.07,
-        "net": -1631,
+        "net": -1660,
         "moved": 0
       },
       "floor": 2,
-      "ceiling": 7,
-      "haul": 0.033,
-      "sd": 2.31,
+      "ceiling": 8,
+      "haul": 0.046,
+      "sd": 2.51,
       "xpts5": 17.6,
       "fdr3": 3.0,
       "form_rising": true,
@@ -53834,13 +53834,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.1,
-        "net": -1150,
+        "net": -1159,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.003,
-      "sd": 1.56,
+      "ceiling": 2,
+      "haul": 0.001,
+      "sd": 1.39,
       "xpts5": 6.0,
       "fdr3": 3.0,
       "form_rising": false,
@@ -53950,7 +53950,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.42,
+      "sd": 0.52,
       "xpts5": 0.5,
       "fdr3": 3.0,
       "form_rising": false,
@@ -54060,7 +54060,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.39,
+      "sd": 0.47,
       "xpts5": 0.5,
       "fdr3": 3.0,
       "form_rising": false,
@@ -54164,7 +54164,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -55,
+        "net": -56,
         "moved": 0
       },
       "floor": 0,
@@ -54274,13 +54274,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.21,
-        "net": -2515,
+        "net": -2533,
         "moved": -1
       },
       "floor": 2,
       "ceiling": 7,
-      "haul": 0.045,
-      "sd": 2.57,
+      "haul": 0.043,
+      "sd": 2.47,
       "xpts5": 15.3,
       "fdr3": 2.7,
       "form_rising": false,
@@ -54384,7 +54384,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -369,
+        "net": -373,
         "moved": 0
       },
       "floor": 0,
@@ -54494,13 +54494,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -386,
+        "net": -391,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.002,
-      "sd": 1.59,
+      "haul": 0.003,
+      "sd": 1.7,
       "xpts5": 6.4,
       "fdr3": 2.7,
       "form_rising": true,
@@ -54604,13 +54604,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -367,
+        "net": -372,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.016,
-      "sd": 2.11,
+      "haul": 0.013,
+      "sd": 2.05,
       "xpts5": 7.4,
       "fdr3": 2.7,
       "form_rising": false,
@@ -54713,14 +54713,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.43,
-        "net": 61732,
+        "score": 0.44,
+        "net": 62717,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 11,
-      "haul": 0.177,
-      "sd": 4.22,
+      "haul": 0.176,
+      "sd": 4.29,
       "xpts5": 24.8,
       "fdr3": 2.7,
       "form_rising": true,
@@ -54824,13 +54824,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.61,
-        "net": -46983,
+        "net": -47406,
         "moved": -1
       },
       "floor": 2,
       "ceiling": 10,
-      "haul": 0.128,
-      "sd": 4.07,
+      "haul": 0.122,
+      "sd": 4.14,
       "xpts5": 22.7,
       "fdr3": 2.7,
       "form_rising": true,
@@ -54933,14 +54933,14 @@
       },
       "price_pred": {
         "dir": "fall",
-        "score": 0.9,
-        "net": -32372,
+        "score": 0.91,
+        "net": -32543,
         "moved": -1
       },
       "floor": 1,
       "ceiling": 8,
-      "haul": 0.044,
-      "sd": 2.88,
+      "haul": 0.043,
+      "sd": 2.89,
       "xpts5": 13.5,
       "fdr3": 2.7,
       "form_rising": false,
@@ -55043,14 +55043,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.66,
-        "net": 7920,
+        "score": 0.67,
+        "net": 8009,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.011,
-      "sd": 2.07,
+      "haul": 0.01,
+      "sd": 1.99,
       "xpts5": 7.4,
       "fdr3": 2.7,
       "form_rising": true,
@@ -55154,13 +55154,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -215,
+        "net": -218,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 4,
-      "haul": 0.013,
-      "sd": 2.1,
+      "ceiling": 3,
+      "haul": 0.014,
+      "sd": 1.98,
       "xpts5": 7.1,
       "fdr3": 2.7,
       "form_rising": false,
@@ -55264,13 +55264,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.06,
-        "net": -687,
+        "net": -692,
         "moved": -1
       },
       "floor": 0,
-      "ceiling": 4,
-      "haul": 0.015,
-      "sd": 2.22,
+      "ceiling": 3,
+      "haul": 0.018,
+      "sd": 2.12,
       "xpts5": 8.3,
       "fdr3": 2.7,
       "form_rising": false,
@@ -55374,13 +55374,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.09,
-        "net": -1074,
+        "net": -1078,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 4,
-      "haul": 0.019,
-      "sd": 2.23,
+      "haul": 0.018,
+      "sd": 2.18,
       "xpts5": 13.4,
       "fdr3": 2.7,
       "form_rising": false,
@@ -55709,8 +55709,8 @@
       },
       "floor": 0,
       "ceiling": 0,
-      "haul": 0.0,
-      "sd": 0.69,
+      "haul": 0.002,
+      "sd": 0.96,
       "xpts5": 1.8,
       "fdr3": 2.7,
       "form_rising": true,
@@ -55924,7 +55924,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -496,
+        "net": -499,
         "moved": 0
       },
       "floor": 0,
@@ -56034,13 +56034,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -436,
+        "net": -442,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.003,
-      "sd": 1.79,
+      "haul": 0.001,
+      "sd": 1.63,
       "xpts5": 8.8,
       "fdr3": 3.3,
       "form_rising": true,
@@ -56056,7 +56056,7 @@
       "price": 6.6,
       "xpts": 4.9,
       "xpts_h": 14.3,
-      "own": "24.8",
+      "own": "24.9",
       "owned": true,
       "next": {
         "opp": "MCI",
@@ -56144,13 +56144,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 227829,
+        "net": 228441,
         "moved": 1
       },
       "floor": 2,
       "ceiling": 10,
-      "haul": 0.159,
-      "sd": 4.07,
+      "haul": 0.113,
+      "sd": 3.72,
       "xpts5": 24.2,
       "fdr3": 3.3,
       "form_rising": true,
@@ -56254,13 +56254,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.27,
-        "net": -3860,
+        "net": -3905,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.01,
-      "sd": 2.12,
+      "ceiling": 4,
+      "haul": 0.015,
+      "sd": 2.1,
       "xpts5": 8.3,
       "fdr3": 3.3,
       "form_rising": false,
@@ -56364,13 +56364,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": 284,
+        "net": 281,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.008,
-      "sd": 1.85,
+      "haul": 0.004,
+      "sd": 1.72,
       "xpts5": 6.2,
       "fdr3": 3.3,
       "form_rising": true,
@@ -56474,13 +56474,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.05,
-        "net": -544,
+        "net": -582,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.009,
-      "sd": 2.17,
+      "haul": 0.011,
+      "sd": 2.15,
       "xpts5": 9.1,
       "fdr3": 3.3,
       "form_rising": true,
@@ -56590,7 +56590,7 @@
       "floor": 0,
       "ceiling": 3,
       "haul": 0.003,
-      "sd": 1.45,
+      "sd": 1.55,
       "xpts5": 5.0,
       "fdr3": 3.3,
       "form_rising": true,
@@ -56694,13 +56694,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -87,
+        "net": -90,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 4,
-      "haul": 0.019,
-      "sd": 2.09,
+      "haul": 0.013,
+      "sd": 1.95,
       "xpts5": 13.9,
       "fdr3": 3.3,
       "form_rising": true,
@@ -56804,13 +56804,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.18,
-        "net": -2116,
+        "net": -2135,
         "moved": 0
       },
-      "floor": 1,
+      "floor": 0,
       "ceiling": 8,
-      "haul": 0.047,
-      "sd": 3.03,
+      "haul": 0.058,
+      "sd": 3.12,
       "xpts5": 14.9,
       "fdr3": 3.3,
       "form_rising": false,
@@ -56914,13 +56914,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -147,
+        "net": -149,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.003,
-      "sd": 1.07,
+      "sd": 1.06,
       "xpts5": 2.7,
       "fdr3": 3.3,
       "form_rising": true,
@@ -57024,13 +57024,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -134,
+        "net": -135,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.0,
-      "sd": 1.08,
+      "sd": 1.1,
       "xpts5": 3.9,
       "fdr3": 3.3,
       "form_rising": false,
@@ -57139,8 +57139,8 @@
       },
       "floor": 0,
       "ceiling": 0,
-      "haul": 0.002,
-      "sd": 0.97,
+      "haul": 0.0,
+      "sd": 0.85,
       "xpts5": 1.2,
       "fdr3": 3.3,
       "form_rising": true,
@@ -57244,7 +57244,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -69,
+        "net": -67,
         "moved": 0
       },
       "floor": 0,
@@ -57354,7 +57354,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 13,
+        "net": 12,
         "moved": 0
       },
       "floor": 0,
@@ -57574,13 +57574,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -105186,
+        "net": -106109,
         "moved": 0
       },
       "floor": 2,
-      "ceiling": 9,
-      "haul": 0.098,
-      "sd": 3.48,
+      "ceiling": 10,
+      "haul": 0.12,
+      "sd": 3.72,
       "xpts5": 21.3,
       "fdr3": 2.7,
       "form_rising": true,
@@ -57684,13 +57684,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -88,
+        "net": -87,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.68,
+      "sd": 0.59,
       "xpts5": 1.3,
       "fdr3": 2.7,
       "form_rising": true,
@@ -57793,14 +57793,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.4,
-        "net": 4858,
+        "score": 0.41,
+        "net": 4897,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 8,
-      "haul": 0.05,
-      "sd": 3.19,
+      "haul": 0.06,
+      "sd": 3.14,
       "xpts5": 15.7,
       "fdr3": 2.7,
       "form_rising": true,
@@ -57903,14 +57903,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.02,
-        "net": -298,
+        "score": 0.03,
+        "net": -302,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.018,
-      "sd": 2.31,
+      "haul": 0.016,
+      "sd": 2.26,
       "xpts5": 10.8,
       "fdr3": 2.7,
       "form_rising": false,
@@ -58014,13 +58014,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -65,
+        "net": -67,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.47,
+      "sd": 0.54,
       "xpts5": 0.5,
       "fdr3": 2.7,
       "form_rising": false,
@@ -58124,13 +58124,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": 429,
+        "net": 436,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 3,
-      "haul": 0.003,
-      "sd": 1.36,
+      "haul": 0.001,
+      "sd": 1.23,
       "xpts5": 3.3,
       "fdr3": 2.7,
       "form_rising": true,
@@ -58234,13 +58234,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -767,
+        "net": -757,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.005,
-      "sd": 1.71,
+      "haul": 0.004,
+      "sd": 1.63,
       "xpts5": 5.4,
       "fdr3": 2.7,
       "form_rising": false,
@@ -58344,13 +58344,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": 423,
+        "net": 427,
         "moved": 0
       },
       "floor": 2,
       "ceiling": 4,
-      "haul": 0.013,
-      "sd": 1.8,
+      "haul": 0.021,
+      "sd": 1.89,
       "xpts5": 15.9,
       "fdr3": 2.7,
       "form_rising": false,
@@ -58674,13 +58674,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.37,
-        "net": -4408,
+        "net": -4445,
         "moved": -1
       },
       "floor": 2,
-      "ceiling": 8,
-      "haul": 0.048,
-      "sd": 2.73,
+      "ceiling": 7,
+      "haul": 0.045,
+      "sd": 2.67,
       "xpts5": 15.0,
       "fdr3": 4.0,
       "form_rising": false,
@@ -58783,14 +58783,14 @@
       },
       "price_pred": {
         "dir": "fall",
-        "score": 0.95,
-        "net": -11417,
+        "score": 0.96,
+        "net": -11520,
         "moved": -1
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.03,
-      "sd": 2.61,
+      "haul": 0.026,
+      "sd": 2.53,
       "xpts5": 11.8,
       "fdr3": 4.0,
       "form_rising": false,
@@ -58894,7 +58894,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 4,
+        "net": 3,
         "moved": 0
       },
       "floor": 0,
@@ -59004,13 +59004,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -128,
+        "net": -130,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.006,
-      "sd": 1.65,
+      "haul": 0.004,
+      "sd": 1.61,
       "xpts5": 6.5,
       "fdr3": 4.0,
       "form_rising": true,
@@ -59114,13 +59114,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.81,
-        "net": 9692,
+        "net": 9754,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.013,
-      "sd": 2.27,
+      "haul": 0.014,
+      "sd": 2.13,
       "xpts5": 8.4,
       "fdr3": 4.0,
       "form_rising": true,
@@ -59224,13 +59224,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -119,
+        "net": -120,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.014,
-      "sd": 2.08,
+      "haul": 0.004,
+      "sd": 1.86,
       "xpts5": 9.0,
       "fdr3": 4.0,
       "form_rising": false,
@@ -59448,9 +59448,9 @@
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 3,
-      "haul": 0.008,
-      "sd": 1.84,
+      "ceiling": 4,
+      "haul": 0.01,
+      "sd": 2.03,
       "xpts5": 6.4,
       "fdr3": 4.0,
       "form_rising": false,
@@ -59554,13 +59554,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -64,
+        "net": -66,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.002,
-      "sd": 1.18,
+      "haul": 0.003,
+      "sd": 1.31,
       "xpts5": 3.0,
       "fdr3": 4.0,
       "form_rising": false,
@@ -59664,13 +59664,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -184,
+        "net": -187,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
-      "haul": 0.002,
-      "sd": 0.91,
+      "haul": 0.0,
+      "sd": 0.79,
       "xpts5": 1.0,
       "fdr3": 4.0,
       "form_rising": false,
@@ -59774,13 +59774,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.05,
-        "net": -549,
+        "net": -557,
         "moved": -1
       },
       "floor": 1,
       "ceiling": 4,
       "haul": 0.01,
-      "sd": 1.86,
+      "sd": 1.85,
       "xpts5": 10.7,
       "fdr3": 4.0,
       "form_rising": false,
@@ -59884,7 +59884,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.1,
-        "net": -1246,
+        "net": -1251,
         "moved": 0
       },
       "floor": 0,
@@ -59994,13 +59994,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.12,
-        "net": -1490,
+        "net": -1496,
         "moved": -1
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.003,
-      "sd": 1.91,
+      "haul": 0.01,
+      "sd": 2.1,
       "xpts5": 9.5,
       "fdr3": 4.0,
       "form_rising": true,
@@ -60214,13 +60214,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.61,
-        "net": -7346,
+        "net": -7354,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.005,
-      "sd": 1.5,
+      "haul": 0.009,
+      "sd": 1.71,
       "xpts5": 4.8,
       "fdr3": 4.0,
       "form_rising": false,
@@ -60323,14 +60323,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.65,
-        "net": -7830,
+        "score": 0.66,
+        "net": -7873,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.014,
-      "sd": 1.93,
+      "haul": 0.008,
+      "sd": 1.83,
       "xpts5": 7.8,
       "fdr3": 3.0,
       "form_rising": false,
@@ -60434,13 +60434,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": 189,
+        "net": 203,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 1,
       "haul": 0.0,
-      "sd": 0.67,
+      "sd": 0.72,
       "xpts5": 2.0,
       "fdr3": 3.0,
       "form_rising": true,
@@ -60544,7 +60544,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.34,
-        "net": -4116,
+        "net": -4140,
         "moved": 0
       },
       "floor": 0,
@@ -60654,13 +60654,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.02,
-        "net": 264,
+        "net": 288,
         "moved": -1
       },
       "floor": 2,
       "ceiling": 4,
-      "haul": 0.007,
-      "sd": 1.55,
+      "haul": 0.005,
+      "sd": 1.42,
       "xpts5": 12.1,
       "fdr3": 3.0,
       "form_rising": false,
@@ -60874,7 +60874,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -184,
+        "net": -186,
         "moved": 0
       },
       "floor": 0,
@@ -60984,7 +60984,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": -390,
+        "net": -391,
         "moved": 0
       },
       "floor": 0,
@@ -61100,7 +61100,7 @@
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.37,
+      "sd": 0.4,
       "xpts5": 0.5,
       "fdr3": 3.0,
       "form_rising": true,
@@ -61203,14 +61203,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.01,
-        "net": 178,
+        "score": 0.02,
+        "net": 185,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.003,
-      "sd": 1.56,
+      "haul": 0.002,
+      "sd": 1.4,
       "xpts5": 7.5,
       "fdr3": 3.0,
       "form_rising": true,
@@ -61314,13 +61314,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.25,
-        "net": 2998,
+        "net": 3048,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
       "haul": 0.007,
-      "sd": 1.91,
+      "sd": 1.93,
       "xpts5": 8.3,
       "fdr3": 3.0,
       "form_rising": false,
@@ -61424,13 +61424,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -28,
+        "net": -27,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.001,
-      "sd": 0.96,
+      "sd": 0.93,
       "xpts5": 2.5,
       "fdr3": 3.0,
       "form_rising": true,
@@ -61534,13 +61534,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 107,
+        "net": 112,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.0,
-      "sd": 0.69,
+      "sd": 0.72,
       "xpts5": 1.5,
       "fdr3": 3.0,
       "form_rising": true,
@@ -61864,7 +61864,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 88,
+        "net": 93,
         "moved": 0
       },
       "floor": 0,
@@ -61974,13 +61974,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.17,
-        "net": -3211,
+        "net": -3244,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.012,
-      "sd": 1.91,
+      "haul": 0.007,
+      "sd": 1.99,
       "xpts5": 6.5,
       "fdr3": 2.0,
       "form_rising": false,
@@ -62084,13 +62084,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 82056,
+        "net": 82770,
         "moved": 1
       },
       "floor": 2,
       "ceiling": 9,
-      "haul": 0.071,
-      "sd": 3.32,
+      "haul": 0.081,
+      "sd": 3.44,
       "xpts5": 18.3,
       "fdr3": 2.0,
       "form_rising": true,
@@ -62194,13 +62194,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 62,
+        "net": 64,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.48,
+      "sd": 0.41,
       "xpts5": 0.5,
       "fdr3": 3.3,
       "form_rising": false,
@@ -62303,14 +62303,14 @@
       },
       "price_pred": {
         "dir": "fall",
-        "score": 0.49,
-        "net": -101397,
+        "score": 0.5,
+        "net": -102663,
         "moved": -1
       },
       "floor": 2,
       "ceiling": 9,
-      "haul": 0.068,
-      "sd": 3.34,
+      "haul": 0.083,
+      "sd": 3.48,
       "xpts5": 21.2,
       "fdr3": 3.3,
       "form_rising": true,
@@ -62414,13 +62414,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.16,
-        "net": -1908,
+        "net": -1922,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.51,
+      "sd": 0.47,
       "xpts5": 2.4,
       "fdr3": 3.3,
       "form_rising": false,
@@ -62436,7 +62436,7 @@
       "price": 6.7,
       "xpts": 3.4,
       "xpts_h": 12.2,
-      "own": "28.6",
+      "own": "28.5",
       "owned": true,
       "next": {
         "opp": "TOT",
@@ -62524,13 +62524,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -490857,
+        "net": -495682,
         "moved": -1
       },
       "floor": 2,
       "ceiling": 8,
-      "haul": 0.028,
-      "sd": 2.67,
+      "haul": 0.043,
+      "sd": 2.78,
       "xpts5": 20.8,
       "fdr3": 2.7,
       "form_rising": false,
@@ -62634,13 +62634,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 95,
+        "net": 91,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.61,
+      "sd": 0.68,
       "xpts5": 1.8,
       "fdr3": 2.7,
       "form_rising": false,
@@ -62744,13 +62744,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -32,
+        "net": -33,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.31,
+      "sd": 0.29,
       "xpts5": 0.5,
       "fdr3": 2.7,
       "form_rising": false,
@@ -62854,13 +62854,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 241638,
+        "net": 244579,
         "moved": 1
       },
-      "floor": 2,
+      "floor": 1,
       "ceiling": 10,
-      "haul": 0.101,
-      "sd": 3.7,
+      "haul": 0.105,
+      "sd": 3.82,
       "xpts5": 20.3,
       "fdr3": 2.0,
       "form_rising": true,
@@ -62963,8 +62963,8 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.07,
-        "net": -898,
+        "score": 0.08,
+        "net": -904,
         "moved": 0
       },
       "floor": 0,
@@ -63074,7 +63074,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -761,
+        "net": -765,
         "moved": 0
       },
       "floor": 0,
@@ -63184,13 +63184,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 0.05,
-        "net": -629,
+        "net": -628,
         "moved": -1
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.008,
-      "sd": 1.85,
+      "haul": 0.001,
+      "sd": 1.53,
       "xpts5": 6.7,
       "fdr3": 2.3,
       "form_rising": false,
@@ -63403,14 +63403,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.74,
-        "net": -26450,
+        "score": 0.75,
+        "net": -26676,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 7,
-      "haul": 0.022,
-      "sd": 2.64,
+      "ceiling": 8,
+      "haul": 0.028,
+      "sd": 2.74,
       "xpts5": 14.9,
       "fdr3": 2.3,
       "form_rising": true,
@@ -63514,7 +63514,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -23,
+        "net": -24,
         "moved": 0
       },
       "floor": 0,
@@ -63624,13 +63624,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -59,
+        "net": -57,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.18,
+      "sd": 0.23,
       "xpts5": 0.8,
       "fdr3": 2.3,
       "form_rising": false,
@@ -63734,13 +63734,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.05,
-        "net": 645,
+        "net": 644,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.0,
-      "sd": 1.37,
+      "haul": 0.003,
+      "sd": 1.3,
       "xpts5": 4.5,
       "fdr3": 2.3,
       "form_rising": true,
@@ -63756,7 +63756,7 @@
       "price": 7.5,
       "xpts": 2.0,
       "xpts_h": 6.1,
-      "own": "25.7",
+      "own": "25.8",
       "owned": false,
       "next": {
         "opp": "COV",
@@ -63844,12 +63844,12 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 330288,
+        "net": 334560,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 4,
-      "haul": 0.009,
+      "haul": 0.012,
       "sd": 2.28,
       "xpts5": 10.4,
       "fdr3": 2.3,
@@ -63954,7 +63954,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -247,
+        "net": -254,
         "moved": 0
       },
       "floor": 0,
@@ -64064,7 +64064,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -20349,
+        "net": -20504,
         "moved": 0
       },
       "floor": 0,
@@ -64174,7 +64174,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -36,
+        "net": -37,
         "moved": 0
       },
       "floor": 0,
@@ -64283,14 +64283,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.0,
-        "net": -16,
+        "score": 0.01,
+        "net": -64,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.024,
-      "sd": 2.74,
+      "haul": 0.031,
+      "sd": 2.88,
       "xpts5": 12.1,
       "fdr3": 3.3,
       "form_rising": true,
@@ -64394,13 +64394,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -54,
+        "net": -49,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 1,
-      "haul": 0.001,
-      "sd": 0.69,
+      "haul": 0.0,
+      "sd": 0.65,
       "xpts5": 1.5,
       "fdr3": 3.3,
       "form_rising": false,
@@ -64503,8 +64503,8 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.04,
-        "net": -538,
+        "score": 0.05,
+        "net": -541,
         "moved": 0
       },
       "floor": 0,
@@ -64614,13 +64614,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -905,
+        "net": -917,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.0,
-      "sd": 1.1,
+      "sd": 1.15,
       "xpts5": 3.8,
       "fdr3": 3.3,
       "form_rising": false,
@@ -64723,14 +64723,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.15,
-        "net": -1854,
+        "score": 0.16,
+        "net": -1880,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.003,
-      "sd": 1.71,
+      "sd": 1.68,
       "xpts5": 7.0,
       "fdr3": 3.7,
       "form_rising": false,
@@ -64746,7 +64746,7 @@
       "price": 6.4,
       "xpts": 0.0,
       "xpts_h": 0.0,
-      "own": "3.0",
+      "own": "2.9",
       "owned": false,
       "next": {
         "opp": "ARS",
@@ -64834,7 +64834,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -79024,
+        "net": -80326,
         "moved": 0
       },
       "floor": 0,
@@ -64944,13 +64944,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": -448,
+        "net": -454,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.003,
-      "sd": 1.54,
+      "haul": 0.004,
+      "sd": 1.58,
       "xpts5": 5.9,
       "fdr3": 3.7,
       "form_rising": true,
@@ -65053,14 +65053,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.04,
-        "net": 3312,
+        "score": 0.05,
+        "net": 3757,
         "moved": 0
       },
       "floor": 2,
-      "ceiling": 10,
-      "haul": 0.104,
-      "sd": 3.78,
+      "ceiling": 11,
+      "haul": 0.126,
+      "sd": 3.93,
       "xpts5": 22.6,
       "fdr3": 3.3,
       "form_rising": false,
@@ -65163,14 +65163,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.56,
-        "net": -6768,
+        "score": 0.57,
+        "net": -6853,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.001,
-      "sd": 1.63,
+      "haul": 0.006,
+      "sd": 1.83,
       "xpts5": 6.6,
       "fdr3": 3.7,
       "form_rising": false,
@@ -65274,7 +65274,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.07,
-        "net": 1700,
+        "net": 1724,
         "moved": 0
       },
       "floor": 0,
@@ -65384,13 +65384,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.35,
-        "net": -5079,
+        "net": -5112,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 7,
-      "haul": 0.021,
-      "sd": 2.62,
+      "haul": 0.018,
+      "sd": 2.59,
       "xpts5": 13.1,
       "fdr3": 3.7,
       "form_rising": true,
@@ -65494,7 +65494,7 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -59545,
+        "net": -59939,
         "moved": -1
       },
       "floor": 0,
@@ -65516,7 +65516,7 @@
       "price": 4.9,
       "xpts": 0.3,
       "xpts_h": 0.9,
-      "own": "0.0",
+      "own": "0.1",
       "owned": false,
       "next": {
         "opp": "LIV",
@@ -65604,13 +65604,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.14,
-        "net": 1651,
+        "net": 1668,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.66,
+      "sd": 0.67,
       "xpts5": 1.4,
       "fdr3": 3.3,
       "form_rising": true,
@@ -65714,13 +65714,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": 14,
+        "net": 11,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.54,
+      "sd": 0.48,
       "xpts5": 0.5,
       "fdr3": 3.3,
       "form_rising": false,
@@ -65824,13 +65824,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.44,
-        "net": -6682,
+        "net": -6699,
         "moved": 0
       },
       "floor": 2,
-      "ceiling": 6,
-      "haul": 0.013,
-      "sd": 2.23,
+      "ceiling": 7,
+      "haul": 0.014,
+      "sd": 2.38,
       "xpts5": 13.6,
       "fdr3": 3.7,
       "form_rising": false,
@@ -65934,13 +65934,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.08,
-        "net": -982,
+        "net": -983,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.003,
-      "sd": 1.32,
+      "haul": 0.001,
+      "sd": 1.05,
       "xpts5": 3.2,
       "fdr3": 3.7,
       "form_rising": true,
@@ -66044,13 +66044,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.25,
-        "net": -3376,
+        "net": -3416,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.27,
+      "sd": 0.26,
       "xpts5": 0.5,
       "fdr3": 3.7,
       "form_rising": false,
@@ -66154,13 +66154,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": 125,
+        "net": 135,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.003,
-      "sd": 1.43,
+      "haul": 0.0,
+      "sd": 1.46,
       "xpts5": 4.8,
       "fdr3": 3.7,
       "form_rising": true,
@@ -66264,13 +66264,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 371850,
+        "net": 374028,
         "moved": 1
       },
       "floor": 2,
       "ceiling": 9,
-      "haul": 0.082,
-      "sd": 3.54,
+      "haul": 0.084,
+      "sd": 3.57,
       "xpts5": 21.9,
       "fdr3": 3.0,
       "form_rising": true,
@@ -66374,13 +66374,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.02,
-        "net": -189,
+        "net": -193,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 1,
-      "haul": 0.001,
-      "sd": 0.92,
+      "haul": 0.0,
+      "sd": 0.96,
       "xpts5": 2.7,
       "fdr3": 3.0,
       "form_rising": false,
@@ -66484,7 +66484,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -14,
+        "net": -13,
         "moved": 0
       },
       "floor": 0,
@@ -66594,13 +66594,13 @@
       "price_pred": {
         "dir": "fall",
         "score": 1.0,
-        "net": -262185,
+        "net": -264114,
         "moved": -1
       },
       "floor": 2,
-      "ceiling": 8,
-      "haul": 0.044,
-      "sd": 2.95,
+      "ceiling": 9,
+      "haul": 0.045,
+      "sd": 3.0,
       "xpts5": 23.2,
       "fdr3": 2.7,
       "form_rising": false,
@@ -66704,7 +66704,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -20,
+        "net": -21,
         "moved": 0
       },
       "floor": 0,
@@ -66814,7 +66814,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.01,
-        "net": -152,
+        "net": -155,
         "moved": 0
       },
       "floor": 0,
@@ -66924,13 +66924,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 0.08,
-        "net": 43596,
+        "net": 43369,
         "moved": 1
       },
       "floor": 2,
-      "ceiling": 11,
-      "haul": 0.16,
-      "sd": 4.06,
+      "ceiling": 12,
+      "haul": 0.219,
+      "sd": 4.24,
       "xpts5": 30.2,
       "fdr3": 3.0,
       "form_rising": true,
@@ -67034,7 +67034,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.06,
-        "net": -686,
+        "net": -691,
         "moved": 0
       },
       "floor": 0,
@@ -67144,13 +67144,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.07,
-        "net": -803,
+        "net": -805,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
       "haul": 0.003,
-      "sd": 1.61,
+      "sd": 1.46,
       "xpts5": 4.6,
       "fdr3": 2.7,
       "form_rising": false,
@@ -67253,8 +67253,8 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.78,
-        "net": -30085,
+        "score": 0.79,
+        "net": -30296,
         "moved": 0
       },
       "floor": 0,
@@ -67363,14 +67363,14 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.3,
-        "net": -3615,
+        "score": 0.31,
+        "net": -3669,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.003,
-      "sd": 1.7,
+      "haul": 0.001,
+      "sd": 1.46,
       "xpts5": 6.6,
       "fdr3": 3.3,
       "form_rising": false,
@@ -67474,13 +67474,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 19202,
+        "net": 19229,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.007,
-      "sd": 1.91,
+      "haul": 0.002,
+      "sd": 1.74,
       "xpts5": 7.0,
       "fdr3": 3.3,
       "form_rising": true,
@@ -67694,7 +67694,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": 493,
+        "net": 497,
         "moved": 0
       },
       "floor": 0,
@@ -67804,13 +67804,13 @@
       "price_pred": {
         "dir": "rise",
         "score": 1.0,
-        "net": 41333,
+        "net": 41786,
         "moved": 0
       },
       "floor": 1,
       "ceiling": 8,
-      "haul": 0.03,
-      "sd": 2.91,
+      "haul": 0.043,
+      "sd": 3.07,
       "xpts5": 13.2,
       "fdr3": 2.7,
       "form_rising": true,
@@ -67914,7 +67914,7 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.21,
-        "net": -2552,
+        "net": -2569,
         "moved": 0
       },
       "floor": 0,
@@ -68024,13 +68024,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.03,
-        "net": 314,
+        "net": 326,
         "moved": 0
       },
       "floor": 0,
-      "ceiling": 2,
-      "haul": 0.006,
-      "sd": 1.85,
+      "ceiling": 3,
+      "haul": 0.003,
+      "sd": 1.81,
       "xpts5": 6.0,
       "fdr3": 2.7,
       "form_rising": false,
@@ -68134,13 +68134,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.0,
-        "net": -22,
+        "net": -23,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.53,
+      "sd": 0.47,
       "xpts5": 0.5,
       "fdr3": 2.7,
       "form_rising": false,
@@ -68244,13 +68244,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.59,
-        "net": -7034,
+        "net": -7083,
         "moved": 0
       },
-      "floor": 0,
+      "floor": 1,
       "ceiling": 3,
-      "haul": 0.003,
-      "sd": 1.95,
+      "haul": 0.004,
+      "sd": 1.86,
       "xpts5": 8.6,
       "fdr3": 4.0,
       "form_rising": false,
@@ -68354,13 +68354,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.18,
-        "net": -2138,
+        "net": -2131,
         "moved": 0
       },
       "floor": 1,
-      "ceiling": 7,
-      "haul": 0.031,
-      "sd": 2.89,
+      "ceiling": 8,
+      "haul": 0.024,
+      "sd": 2.77,
       "xpts5": 11.9,
       "fdr3": 4.0,
       "form_rising": true,
@@ -68463,8 +68463,8 @@
       },
       "price_pred": {
         "dir": "stable",
-        "score": 0.43,
-        "net": -9556,
+        "score": 0.44,
+        "net": -9640,
         "moved": 0
       },
       "floor": 0,
@@ -68574,13 +68574,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.26,
-        "net": -3068,
+        "net": -3089,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 2,
-      "haul": 0.003,
-      "sd": 1.56,
+      "haul": 0.004,
+      "sd": 1.71,
       "xpts5": 6.5,
       "fdr3": 3.0,
       "form_rising": true,
@@ -68684,13 +68684,13 @@
       "price_pred": {
         "dir": "stable",
         "score": 0.04,
-        "net": 499,
+        "net": 524,
         "moved": 0
       },
       "floor": 0,
       "ceiling": 0,
       "haul": 0.0,
-      "sd": 0.19,
+      "sd": 0.14,
       "xpts5": 0.0,
       "fdr3": 3.0,
       "form_rising": true,
