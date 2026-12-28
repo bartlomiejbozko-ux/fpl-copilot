@@ -1508,7 +1508,7 @@
         "115": {
           "name": "De Cuyper",
           "pos": "DEF",
-          "pred": 5.2,
+          "pred": 5.4,
           "cap": false,
           "actual": null
         },
@@ -1522,7 +1522,7 @@
         "112": {
           "name": "Van Hecke",
           "pos": "DEF",
-          "pred": 3.9,
+          "pred": 3.8,
           "cap": false,
           "actual": null
         },
@@ -1530,7 +1530,7 @@
           "name": "B.Fernandes",
           "pos": "MID",
           "pred": 6.0,
-          "cap": true,
+          "cap": false,
           "actual": null
         },
         "453": {
@@ -1550,7 +1550,7 @@
         "124": {
           "name": "Groß",
           "pos": "MID",
-          "pred": 4.5,
+          "pred": 4.6,
           "cap": false,
           "actual": null
         },
@@ -1564,8 +1564,8 @@
         "411": {
           "name": "Haaland",
           "pos": "FWD",
-          "pred": 5.8,
-          "cap": false,
+          "pred": 6.1,
+          "cap": true,
           "actual": null
         },
         "346": {
@@ -1576,8 +1576,8 @@
           "actual": null
         }
       },
-      "cap": "B.Fernandes",
-      "cap_id": 426,
+      "cap": "Haaland",
+      "cap_id": 411,
       "bench": [
         {
           "id": 572,
@@ -1611,5 +1611,5 @@
       "transfers": []
     }
   },
-  "updated": "2026-12-28T06:14:44Z"
+  "updated": "2026-12-28T09:09:06Z"
 }
