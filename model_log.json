@@ -1609,7 +1609,130 @@
         }
       ],
       "transfers": []
+    },
+    "19": {
+      "players": {
+        "572": {
+          "name": "Tzolakis",
+          "pos": "GK",
+          "pred": 4.3,
+          "cap": false,
+          "actual": null
+        },
+        "115": {
+          "name": "De Cuyper",
+          "pos": "DEF",
+          "pred": 7.5,
+          "cap": true,
+          "actual": null
+        },
+        "362": {
+          "name": "Jacquet",
+          "pos": "DEF",
+          "pred": 5.1,
+          "cap": false,
+          "actual": null
+        },
+        "332": {
+          "name": "Justin",
+          "pos": "DEF",
+          "pred": 5.1,
+          "cap": false,
+          "actual": null
+        },
+        "87": {
+          "name": "Ajer",
+          "pos": "DEF",
+          "pred": 4.9,
+          "cap": false,
+          "actual": null
+        },
+        "124": {
+          "name": "Groß",
+          "pos": "MID",
+          "pred": 6.8,
+          "cap": false,
+          "actual": null
+        },
+        "366": {
+          "name": "Wirtz",
+          "pos": "MID",
+          "pred": 5.8,
+          "cap": false,
+          "actual": null
+        },
+        "40": {
+          "name": "Rogers",
+          "pos": "MID",
+          "pred": 4.9,
+          "cap": false,
+          "actual": null
+        },
+        "453": {
+          "name": "Barnes",
+          "pos": "MID",
+          "pred": 4.4,
+          "cap": false,
+          "actual": null
+        },
+        "411": {
+          "name": "Haaland",
+          "pos": "FWD",
+          "pred": 6.7,
+          "cap": false,
+          "actual": null
+        },
+        "346": {
+          "name": "Calvert-Lewin",
+          "pos": "FWD",
+          "pred": 5.2,
+          "cap": false,
+          "actual": null
+        }
+      },
+      "cap": "De Cuyper",
+      "cap_id": 115,
+      "bench": [
+        {
+          "id": 572,
+          "name": "Tzolakis",
+          "pos": "GK",
+          "pred": 4.3,
+          "actual": null
+        },
+        {
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "pos": "FWD",
+          "pred": 5.2,
+          "actual": null
+        },
+        {
+          "id": 332,
+          "name": "Justin",
+          "pos": "DEF",
+          "pred": 5.1,
+          "actual": null
+        },
+        {
+          "id": 449,
+          "name": "Hall",
+          "pos": "DEF",
+          "pred": 2.9,
+          "actual": null
+        }
+      ],
+      "transfers": [
+        {
+          "out_id": 426,
+          "out_name": "B.Fernandes",
+          "in_id": 127,
+          "in_name": "Gomez",
+          "out_actual": null,
+          "in_actual": null
+        }
+      ]
     }
   },
-  "updated": "2026-12-29T18:07:29Z"
+  "updated": "2026-12-29T21:05:50Z"
 }
