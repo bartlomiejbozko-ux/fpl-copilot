@@ -1626,13 +1626,6 @@
           "cap": true,
           "actual": null
         },
-        "87": {
-          "name": "Ajer",
-          "pos": "DEF",
-          "pred": 5.1,
-          "cap": false,
-          "actual": null
-        },
         "362": {
           "name": "Jacquet",
           "pos": "DEF",
@@ -1647,6 +1640,13 @@
           "cap": false,
           "actual": null
         },
+        "87": {
+          "name": "Ajer",
+          "pos": "DEF",
+          "pred": 5.0,
+          "cap": false,
+          "actual": null
+        },
         "124": {
           "name": "Groß",
           "pos": "MID",
@@ -1657,7 +1657,7 @@
         "366": {
           "name": "Wirtz",
           "pos": "MID",
-          "pred": 5.9,
+          "pred": 6.4,
           "cap": false,
           "actual": null
         },
@@ -1718,21 +1718,12 @@
           "id": 449,
           "name": "Hall",
           "pos": "DEF",
-          "pred": 2.8,
+          "pred": 2.9,
           "actual": null
         }
       ],
-      "transfers": [
-        {
-          "out_id": 426,
-          "out_name": "B.Fernandes",
-          "in_id": 127,
-          "in_name": "Gomez",
-          "out_actual": null,
-          "in_actual": null
-        }
-      ]
+      "transfers": []
     }
   },
-  "updated": "2026-12-30T21:06:04Z"
+  "updated": "2026-12-31T00:15:24Z"
 }
